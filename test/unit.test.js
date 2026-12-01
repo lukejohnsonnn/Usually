@@ -268,12 +268,27 @@ test("matcher: joined, split and hyphenated words are understood", () => {
   assert.notEqual(G.matchTextAnswer(caps, "saltlakecity").exact, true);
 });
 
-test("stack-up percentile follows the bell curve", async () => {
-  const { curvePercentile } = await import("../src/service.js");
-  assert.equal(curvePercentile(600, 600, 100), 50);
-  assert.equal(curvePercentile(700, 600, 100), 84);
-  assert.equal(curvePercentile(500, 600, 100), 16);
-  assert.ok(curvePercentile(1225, 600, 100) >= 99);
+test("stack-up: 'you beat' matches the shaded share of the curve, even for lopsided scores", async () => {
+  const { curvePercentile, scoreCurve } = await import("../src/service.js");
+  // most players bunched low, a few high: a lopsided day
+  const scores = [380, 400, 410, 420, 430, 440, 450, 460, 470, 480, 500, 520, 560, 620, 700, 820, 900, 950];
+  for (const me of [420, 520, 700, 900]) {
+    const all = scores.concat(me);
+    const c = scoreCurve(all, me);
+    // area under the drawn curve left of my score, as the chart shades it
+    let left = 0, total = 0;
+    for (let i = 1; i < c.points.length; i++) {
+      const [x0, y0] = c.points[i - 1], [x1, y1] = c.points[i];
+      const slab = ((y0 + y1) / 2) * (x1 - x0);
+      total += slab;
+      if (x1 <= me) left += slab; else if (x0 < me) left += slab * ((me - x0) / (x1 - x0));
+    }
+    const shaded = Math.round((left / total) * 100);
+    assert.ok(Math.abs(curvePercentile(me, all) - shaded) <= 3, `score ${me}: says ${curvePercentile(me, all)}%, shades ${shaded}%`);
+    // and it stays close to the plain share of players below
+    const plain = Math.round((scores.filter((x) => x < me).length / scores.length) * 100);
+    assert.ok(Math.abs(curvePercentile(me, all) - plain) <= 15, `score ${me}: ${curvePercentile(me, all)}% vs ${plain}% below`);
+  }
 });
 
 test("matcher: C# and C++ survive symbol stripping", () => {
