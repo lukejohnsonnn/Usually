@@ -25406,7 +25406,8 @@
    "note": null,
    "finale": false,
    "source": "Rijkswaterstaat / Netherlands Environmental Assessment Agency: about 26% of the Netherlands is below sea level",
-   "sourceUrl": "https://www.pbl.nl/en/correction-wording-flood-risks"
+   "sourceUrl": "https://www.pbl.nl/en/correction-wording-flood-risks",
+   "retired": true
   },
   {
    "id": 348,
@@ -32403,7 +32404,8 @@
    "note": "67% — the highest nuclear share of any major country.",
    "finale": false,
    "source": "RTE Bilan électrique 2024 (via Banque des Territoires): nuclear 67.41% of 536.5 TWh",
-   "sourceUrl": "https://www.banquedesterritoires.fr/la-france-produit-toujours-plus-delectricite-decarbonee"
+   "sourceUrl": "https://www.banquedesterritoires.fr/la-france-produit-toujours-plus-delectricite-decarbonee",
+   "retired": true
   },
   {
    "id": 421,
@@ -32436,7 +32438,8 @@
    "note": "A record 62.7% — wind alone supplied a third.",
    "finale": false,
    "source": "Fraunhofer ISE (Energy-Charts), Public electricity generation 2024: renewables 62.7% of net public generation",
-   "sourceUrl": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/public-electricity-generation-2024-renewable-energies-cover-more-than-60-percent-of-german-electricity-consumption-for-the-first-time.html"
+   "sourceUrl": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2025/public-electricity-generation-2024-renewable-energies-cover-more-than-60-percent-of-german-electricity-consumption-for-the-first-time.html",
+   "retired": true
   },
   {
    "id": 424,
@@ -33068,7 +33071,8 @@
    "note": "About a quarter — more than any other country by far. Türkiye is a distant second.",
    "finale": false,
    "source": "FAOSTAT via Helgi Library: China 25.2% of world natural honey production (2022)",
-   "sourceUrl": "https://www.helgilibrary.com/charts/which-country-produces-the-most-honey/"
+   "sourceUrl": "https://www.helgilibrary.com/charts/which-country-produces-the-most-honey/",
+   "retired": true
   },
   {
    "id": 452,
@@ -33112,7 +33116,8 @@
    "note": "About 9 in 10 strands of the world's priciest spice.",
    "finale": false,
    "source": "United Nations: Iran produces about 85–90% of the world's saffron",
-   "sourceUrl": "https://www.un.org/en/node/241367"
+   "sourceUrl": "https://www.un.org/en/node/241367",
+   "retired": true
   },
   {
    "id": 456,
@@ -33156,7 +33161,8 @@
    "note": "About half — India is second with around a fifth.",
    "finale": false,
    "source": "FAO Intergovernmental Group on Tea: China accounts for nearly 50% of world tea production",
-   "sourceUrl": "https://www.fao.org/markets-and-trade/commodities-overview/tea/en/"
+   "sourceUrl": "https://www.fao.org/markets-and-trade/commodities-overview/tea/en/",
+   "retired": true
   },
   {
    "id": 460,
@@ -33167,7 +33173,8 @@
    "note": "Nearly three-quarters — Samsung is second with about 6%.",
    "finale": false,
    "source": "TrendForce, 2Q26: TSMC 72.5% of foundry revenue (Counterpoint: 73%)",
-   "sourceUrl": "https://www.trendforce.com/presscenter/news/20260909-13225.html"
+   "sourceUrl": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+   "retired": true
   },
   {
    "id": 461,
@@ -33211,7 +33218,8 @@
    "note": "South Korea was second with 21%.",
    "finale": false,
    "source": "Clarksons via SteelOrbis: China 63% of global new shipbuilding orders (CGT) in 2025",
-   "sourceUrl": "https://www.steelorbis.com/steel-news/latest-news/china-claims-63-of-new-shipbuilding-orders-globally-in-2025-1428444.htm"
+   "sourceUrl": "https://www.steelorbis.com/steel-news/latest-news/china-claims-63-of-new-shipbuilding-orders-globally-in-2025-1428444.htm",
+   "retired": true
   },
   {
    "id": 465,
@@ -33222,7 +33230,8 @@
    "note": "3,682 tigers in India's last count — double what it had in 2006.",
    "finale": false,
    "source": "India's National Tiger Conservation Authority (2022 census): 3,682 tigers, about 75% of the world's wild tigers",
-   "sourceUrl": "https://www.business-standard.com/india-news/india-has-3682-tigers-home-to-75-of-global-numbers-tiger-census-data-123072900501_1.html"
+   "sourceUrl": "https://www.business-standard.com/india-news/india-has-3682-tigers-home-to-75-of-global-numbers-tiger-census-data-123072900501_1.html",
+   "retired": true
   },
   {
    "id": 466,
@@ -33244,7 +33253,8 @@
    "note": "961 million tonnes in 2025 — India was second with 165 million.",
    "finale": false,
    "source": "worldsteel, 2025 crude steel production: China 960.8 Mt of 1,849.4 Mt world total",
-   "sourceUrl": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/"
+   "sourceUrl": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/",
+   "retired": true
   },
   {
    "id": 468,
@@ -33266,7 +33276,8 @@
    "note": "About 38,600 tonnes, worth around $5 trillion.",
    "finale": false,
    "source": "World Gold Council market primer: central banks and official institutions hold 17% of above-ground gold",
-   "sourceUrl": "https://www.gold.org/goldhub/research/market-primer/gold-market-primer-market-size-and-structure"
+   "sourceUrl": "https://www.gold.org/goldhub/research/market-primer/gold-market-primer-market-size-and-structure",
+   "retired": true
   },
   {
    "id": 470,
@@ -33277,7 +33288,8 @@
    "note": "Still #1 by far — but down from about 30% a year earlier.",
    "finale": false,
    "source": "WTO data via trade reports: China 27.3% of global apparel exports in 2025",
-   "sourceUrl": "https://www.modaes.com/global/markets/the-fashion-factory-china-loses-ground-and-sees-its-global-export-share-drop-by-23-points"
+   "sourceUrl": "https://www.modaes.com/global/markets/the-fashion-factory-china-loses-ground-and-sees-its-global-export-share-drop-by-23-points",
+   "retired": true
   },
   {
    "id": 471,
@@ -33321,7 +33333,8 @@
    "note": "We only ever face one side — but the wobble shows us a bit extra.",
    "finale": false,
    "source": "NASA: taking libration into account, the Moon presents about 59% of its surface to Earth",
-   "sourceUrl": "https://svs.gsfc.nasa.gov/10836"
+   "sourceUrl": "https://svs.gsfc.nasa.gov/10836",
+   "retired": true
   },
   {
    "id": 475,
@@ -34487,6 +34500,149 @@
    ],
    "source": "Human anatomy: longest bones of the body (femur, tibia, fibula, humerus, ulna, radius)",
    "sourceUrl": "https://www.britannica.com/science/femur"
+  },
+  {
+   "id": 500,
+   "kind": "guess",
+   "category": "Nature",
+   "text": "What % of an iceberg is hidden underwater?",
+   "answer": 90,
+   "note": "About 90% — which is why 'the tip of the iceberg' is such a small part of it.",
+   "finale": false,
+   "source": "NOAA / USGS: about 90% of an iceberg's mass lies below the waterline",
+   "sourceUrl": "https://oceanservice.noaa.gov/facts/iceberg.html"
+  },
+  {
+   "id": 501,
+   "kind": "guess",
+   "category": "Science",
+   "text": "An old-style incandescent light bulb turns what % of its energy into light?",
+   "answer": 10,
+   "note": "Only about 10% — the other 90% comes out as heat.",
+   "finale": false,
+   "source": "US Department of Energy: incandescent bulbs give off about 90% of their energy as heat and only 10% as light",
+   "sourceUrl": "https://www.energy.gov/sites/prod/files/guide_to_energy_efficient_lighting.pdf"
+  },
+  {
+   "id": 502,
+   "kind": "guess",
+   "category": "Society",
+   "text": "What % of the time is the average car parked?",
+   "answer": 96,
+   "note": "Cars are driven only about 4% of the time — roughly an hour a day.",
+   "finale": false,
+   "source": "RAC Foundation, Standing Still (2021): the average car in England is driven just 4% of the time",
+   "sourceUrl": "https://www.racfoundation.org/research/mobility/still-standing-still"
+  },
+  {
+   "id": 503,
+   "kind": "guess",
+   "category": "Health",
+   "text": "What % of babies are born on their actual due date?",
+   "answer": 4,
+   "note": "Only about 1 in 25 — most arrive within two weeks either side.",
+   "finale": false,
+   "source": "Jukic et al., Human Reproduction 2013: only about 4% of women deliver on their due date",
+   "sourceUrl": "https://www.livescience.com/38713-pregnancy-length-variable.html"
+  },
+  {
+   "id": 504,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "What % of the world's adults can't swim without help?",
+   "answer": 55,
+   "note": "More than half — in wealthy countries it's about 1 in 4.",
+   "finale": false,
+   "source": "Lloyd's Register Foundation World Risk Poll (Gallup, 2019): 55% of people aged 15+ cannot swim unassisted",
+   "sourceUrl": "https://news.gallup.com/opinion/gallup/352679/majority-worldwide-cannot-swim-women.aspx"
+  },
+  {
+   "id": 505,
+   "kind": "guess",
+   "category": "Nature",
+   "text": "At any moment, what % of Earth's surface is covered by clouds?",
+   "answer": 67,
+   "note": "About two-thirds — clear blue skies over the ocean are rare.",
+   "finale": false,
+   "source": "NASA (Aqua/MODIS satellite data, 2002–2015): clouds cover about 67% of Earth's surface at any given time",
+   "sourceUrl": "https://www.nasa.gov/image-article/cloudy-earth"
+  },
+  {
+   "id": 506,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "By weight, what % of all the birds on Earth are chickens and other farmed poultry?",
+   "answer": 70,
+   "note": "Farmed birds outweigh every wild bird on the planet more than 2 to 1.",
+   "finale": false,
+   "source": "Bar-On, Phillips & Milo, PNAS 2018: domesticated poultry ~70% of bird biomass, wild birds ~30%",
+   "sourceUrl": "https://www.pnas.org/doi/10.1073/pnas.1711842115"
+  },
+  {
+   "id": 507,
+   "kind": "guess",
+   "category": "Society",
+   "text": "Of the world's roughly 7,000 languages, what % are spoken in Papua New Guinea?",
+   "answer": 12,
+   "note": "About 840 languages in one country of 10 million people — the most anywhere.",
+   "finale": false,
+   "source": "Ethnologue: Papua New Guinea has 840 living languages, of about 7,160 worldwide",
+   "sourceUrl": "https://www.ethnologue.com/faq/country-most-languages/"
+  },
+  {
+   "id": 508,
+   "kind": "guess",
+   "category": "Nature",
+   "text": "What % of people struck by lightning survive?",
+   "answer": 90,
+   "note": "About 9 in 10 survive — though many have lasting injuries.",
+   "finale": false,
+   "source": "US National Weather Service: about 10% of people struck by lightning are killed; ~90% survive",
+   "sourceUrl": "https://www.weather.gov/safety/lightning-victims"
+  },
+  {
+   "id": 509,
+   "kind": "guess",
+   "category": "Body",
+   "text": "Your body has trillions of bacteria. What % of the cells in you are actually human?",
+   "answer": 44,
+   "note": "About 30 trillion human cells to 38 trillion bacteria — roughly even.",
+   "finale": false,
+   "source": "Sender, Fuchs & Milo, PLOS Biology 2016: ~30 trillion human cells and ~38 trillion bacteria in a typical adult",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899/"
+  },
+  {
+   "id": 510,
+   "kind": "guess",
+   "category": "Space",
+   "text": "Of the 12 people who have walked on the Moon, what % were American?",
+   "answer": 100,
+   "note": "All 12 — every one an Apollo astronaut, between 1969 and 1972.",
+   "finale": false,
+   "source": "NASA: all twelve Moonwalkers were US astronauts on Apollo 11, 12, 14, 15, 16 and 17",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Apollo_astronauts"
+  },
+  {
+   "id": 511,
+   "kind": "guess",
+   "category": "Nature",
+   "text": "What % of Earth's plant and animal species have scientists not discovered yet?",
+   "answer": 86,
+   "note": "Of about 8.7 million species, only around 1.2 million have been named.",
+   "finale": false,
+   "source": "Mora et al., PLOS Biology 2011: some 86% of species on Earth still await description",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21886479/"
+  },
+  {
+   "id": 512,
+   "kind": "guess",
+   "category": "Space",
+   "text": "What % of all the mass in our Solar System is the Sun?",
+   "answer": 100,
+   "note": "99.86% — every planet, moon and asteroid together is a rounding error.",
+   "finale": false,
+   "source": "NASA: the Sun contains 99.86% of the mass in the Solar System",
+   "sourceUrl": "https://science.nasa.gov/sun/facts/"
   }
  ]
 }
