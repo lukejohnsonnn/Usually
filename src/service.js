@@ -69,26 +69,46 @@ export function prepareOverrides(list, bank) {
 const sameIds = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 // ---------- standings ----------
-/**
- * The day's scores as a bell curve: a normal curve with the scores' mean and
- * spread, 48 steps across mean ± 3 spreads (widened to include your score),
- * heights scaled so the peak is 1. Smooth whatever the number of players.
- */
-export function scoreCurve(scores, yours) {
-  const mean = scores.reduce((a, s) => a + s, 0) / scores.length;
-  const sd = Math.max(60, Math.sqrt(scores.reduce((a, s) => a + (s - mean) ** 2, 0) / scores.length));
-  const lo = Math.max(0, Math.floor(Math.min(yours - 40, mean - 3 * sd) / 50) * 50);
-  const hi = Math.min(MAX_SCORE, Math.ceil(Math.max(yours + 40, mean + 3 * sd) / 50) * 50);
-  const xs = Array.from({ length: 49 }, (_, i) => Math.round(lo + ((hi - lo) * i) / 48));
-  return { from: lo, to: hi, mean: Math.round(mean), sd: Math.round(sd), points: xs.map((x) => [x, Math.round(Math.exp(-0.5 * ((x - mean) / sd) ** 2) * 1000) / 1000]) };
+/** Share of a standard normal curve below z (Abramowitz–Stegun erf). */
+function normalCdf(z) {
+  const x = z / Math.SQRT2;
+  const t = 1 / (1 + 0.3275911 * Math.abs(x));
+  const erf = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x);
+  return 0.5 * (1 + Math.sign(x) * erf);
 }
 
-/** Share of a normal curve below x, as a whole percent (Abramowitz–Stegun erf). */
-export function curvePercentile(x, mean, sd) {
-  const z = (x - mean) / (sd * Math.SQRT2);
-  const t = 1 / (1 + 0.3275911 * Math.abs(z));
-  const erf = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-z * z);
-  return Math.round(50 * (1 + Math.sign(z) * erf));
+/** How wide each score's little bump is: wide enough that the curve stays a soft hill. */
+function curveWidth(scores) {
+  const n = scores.length;
+  const mean = scores.reduce((a, s) => a + s, 0) / n;
+  const sd = Math.sqrt(scores.reduce((a, s) => a + (s - mean) ** 2, 0) / n) || 60;
+  return Math.max(35, 1.06 * sd * n ** -0.2);
+}
+
+/**
+ * The day's scores as a smooth curve: every score adds a soft bump and the bumps
+ * add up (a kernel density), so the hill sits where players actually landed, even
+ * when scores bunch up or lean to one side. 48 steps across the scores (widened to
+ * include yours), heights scaled so the peak is 1.
+ */
+export function scoreCurve(scores, yours) {
+  const h = curveWidth(scores);
+  const lo = Math.max(0, Math.floor(Math.min(yours - 40, Math.min(...scores) - 2.5 * h) / 50) * 50);
+  const hi = Math.min(MAX_SCORE, Math.ceil(Math.max(yours + 40, Math.max(...scores) + 2.5 * h) / 50) * 50);
+  const xs = Array.from({ length: 49 }, (_, i) => Math.round(lo + ((hi - lo) * i) / 48));
+  const ys = xs.map((x) => scores.reduce((a, s) => a + Math.exp(-0.5 * ((x - s) / h) ** 2), 0));
+  const peak = Math.max(...ys) || 1;
+  const mean = scores.reduce((a, s) => a + s, 0) / scores.length;
+  return { from: lo, to: hi, mean: Math.round(mean), width: Math.round(h), points: xs.map((x, i) => [x, Math.round((ys[i] / peak) * 1000) / 1000]) };
+}
+
+/**
+ * The share of that same curve to the left of a score, as a whole percent: exactly
+ * the area the chart shades, so "you beat X%" always matches the picture.
+ */
+export function curvePercentile(x, scores) {
+  const h = curveWidth(scores);
+  return Math.round((100 * scores.reduce((a, s) => a + normalCdf((x - s) / h), 0)) / scores.length);
 }
 
 /** Real players a day needs before the estimated scores drop out. */
@@ -359,7 +379,6 @@ export function createService({ store, bank, now = () => new Date(), overrides =
     // compare against everyone else: take this player's own Daily out once
     const others = all.slice();
     if (play.mode === "daily") { const i = others.indexOf(play.score); if (i >= 0) others.splice(i, 1); }
-    const below = others.filter((s) => s < play.score).length;
     const shown = play.mode === "archive" ? all.concat(play.score) : all; // a replay shows in the curve too
     const curve = scoreCurve(shown, play.score);
     return {
@@ -368,10 +387,9 @@ export function createService({ store, bank, now = () => new Date(), overrides =
       mode: play.mode,
       players: others.length + 1,
       games: await store.gamesPlayed(), // every finished game ever, shown under the curve
-      // While the estimates still fill the chart, read "you beat" off the same bell curve the
-      // player sees, so the number matches the shading (never a flat 0% or 100%).
-      // With enough real players it is the plain share of them you beat.
-      beat: !others.length ? null : seeded ? Math.min(99, Math.max(1, curvePercentile(play.score, curve.mean, curve.sd))) : Math.round((below / others.length) * 100),
+      // "You beat" is read off the same smoothed curve the player sees, so the number always
+      // matches the shaded area (never a flat 0% or 100%).
+      beat: !others.length ? null : Math.min(99, Math.max(1, curvePercentile(play.score, shown))),
       curve,
     };
   }
