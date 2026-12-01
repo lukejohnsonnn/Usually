@@ -1196,6 +1196,496 @@
     "Ophiuchus"
    ],
    "source": "The twelve signs of the Western (tropical) zodiac."
+  },
+  {
+   "id": 16,
+   "prompt": "Name the 12 animals of the Chinese zodiac.",
+   "entries": [
+    [
+     "Rat",
+     "Mouse"
+    ],
+    [
+     "Ox",
+     "Cow",
+     "Bull",
+     "Buffalo"
+    ],
+    [
+     "Tiger"
+    ],
+    [
+     "Rabbit",
+     "Hare"
+    ],
+    [
+     "Dragon"
+    ],
+    [
+     "Snake"
+    ],
+    [
+     "Horse"
+    ],
+    [
+     "Goat",
+     "Sheep",
+     "Ram"
+    ],
+    [
+     "Monkey"
+    ],
+    [
+     "Rooster",
+     "Chicken",
+     "Hen"
+    ],
+    [
+     "Dog"
+    ],
+    [
+     "Pig",
+     "Boar"
+    ]
+   ],
+   "unlisted": [
+    "Cat",
+    "Lion"
+   ],
+   "source": "The twelve animals of the Chinese zodiac."
+  },
+  {
+   "id": 17,
+   "prompt": "Name the seven colours of the rainbow.",
+   "entries": [
+    [
+     "Red"
+    ],
+    [
+     "Orange"
+    ],
+    [
+     "Yellow"
+    ],
+    [
+     "Green"
+    ],
+    [
+     "Blue"
+    ],
+    [
+     "Indigo"
+    ],
+    [
+     "Violet",
+     "Purple"
+    ]
+   ],
+   "unlisted": [
+    "Pink",
+    "White",
+    "Black"
+   ],
+   "source": "The seven traditional colours of the rainbow (Newton): red, orange, yellow, green, blue, indigo, violet."
+  },
+  {
+   "id": 18,
+   "prompt": "Name the six kinds of chess piece.",
+   "entries": [
+    [
+     "King"
+    ],
+    [
+     "Queen"
+    ],
+    [
+     "Rook",
+     "Castle"
+    ],
+    [
+     "Bishop"
+    ],
+    [
+     "Knight",
+     "Horse"
+    ],
+    [
+     "Pawn"
+    ]
+   ],
+   "unlisted": [
+    "Jack",
+    "Prince"
+   ],
+   "source": "The six chess pieces (FIDE Laws of Chess)."
+  },
+  {
+   "id": 19,
+   "prompt": "Name the New Seven Wonders of the World.",
+   "entries": [
+    [
+     "Great Wall of China",
+     "Great Wall"
+    ],
+    [
+     "Petra"
+    ],
+    [
+     "Christ the Redeemer"
+    ],
+    [
+     "Machu Picchu"
+    ],
+    [
+     "Chichén Itzá",
+     "Chichen Itza"
+    ],
+    [
+     "Colosseum",
+     "Roman Colosseum"
+    ],
+    [
+     "Taj Mahal"
+    ]
+   ],
+   "unlisted": [
+    "Eiffel Tower",
+    "Pyramids",
+    "Stonehenge",
+    "Statue of Liberty"
+   ],
+   "source": "The New 7 Wonders of the World, announced 7 July 2007."
+  },
+  {
+   "id": 20,
+   "prompt": "Name the noble gases.",
+   "entries": [
+    [
+     "Helium"
+    ],
+    [
+     "Neon"
+    ],
+    [
+     "Argon"
+    ],
+    [
+     "Krypton"
+    ],
+    [
+     "Xenon"
+    ],
+    [
+     "Radon"
+    ],
+    [
+     "Oganesson"
+    ]
+   ],
+   "unlisted": [
+    "Hydrogen",
+    "Nitrogen",
+    "Oxygen"
+   ],
+   "source": "Group 18 of the periodic table (IUPAC)."
+  },
+  {
+   "id": 21,
+   "prompt": "Name the seven continents.",
+   "entries": [
+    [
+     "Africa"
+    ],
+    [
+     "Antarctica"
+    ],
+    [
+     "Asia"
+    ],
+    [
+     "Australia",
+     "Oceania"
+    ],
+    [
+     "Europe"
+    ],
+    [
+     "North America"
+    ],
+    [
+     "South America"
+    ]
+   ],
+   "unlisted": [
+    "America",
+    "Arctic"
+   ],
+   "source": "The seven-continent model."
+  },
+  {
+   "id": 22,
+   "prompt": "Name the Seven Dwarfs from Disney's Snow White.",
+   "entries": [
+    [
+     "Doc"
+    ],
+    [
+     "Grumpy"
+    ],
+    [
+     "Happy"
+    ],
+    [
+     "Sleepy"
+    ],
+    [
+     "Bashful"
+    ],
+    [
+     "Sneezy"
+    ],
+    [
+     "Dopey"
+    ]
+   ],
+   "unlisted": [
+    "Sneaky",
+    "Lazy"
+   ],
+   "source": "Snow White and the Seven Dwarfs (Disney, 1937)."
+  },
+  {
+   "id": 23,
+   "prompt": "Name the cities that hosted the Summer Olympics from 2000 to 2024.",
+   "entries": [
+    [
+     "Sydney"
+    ],
+    [
+     "Athens"
+    ],
+    [
+     "Beijing"
+    ],
+    [
+     "London"
+    ],
+    [
+     "Rio de Janeiro",
+     "Rio"
+    ],
+    [
+     "Tokyo"
+    ],
+    [
+     "Paris"
+    ]
+   ],
+   "unlisted": [
+    "Los Angeles",
+    "Atlanta",
+    "Barcelona"
+   ],
+   "source": "Summer Olympic host cities 2000–2024 (IOC)."
+  },
+  {
+   "id": 24,
+   "prompt": "Name the five members of the Simpson family.",
+   "entries": [
+    [
+     "Homer"
+    ],
+    [
+     "Marge"
+    ],
+    [
+     "Bart"
+    ],
+    [
+     "Lisa"
+    ],
+    [
+     "Maggie"
+    ]
+   ],
+   "unlisted": [
+    "Abe",
+    "Grampa",
+    "Ned"
+   ],
+   "source": "The Simpsons: Homer, Marge, Bart, Lisa and Maggie."
+  },
+  {
+   "id": 25,
+   "prompt": "Name the five Spice Girls (by nickname or name).",
+   "entries": [
+    [
+     "Scary Spice",
+     "Scary",
+     "Mel B",
+     "Melanie Brown"
+    ],
+    [
+     "Sporty Spice",
+     "Sporty",
+     "Mel C",
+     "Melanie Chisholm"
+    ],
+    [
+     "Baby Spice",
+     "Baby",
+     "Emma Bunton",
+     "Emma"
+    ],
+    [
+     "Ginger Spice",
+     "Ginger",
+     "Geri Halliwell",
+     "Geri"
+    ],
+    [
+     "Posh Spice",
+     "Posh",
+     "Victoria Beckham",
+     "Victoria"
+    ]
+   ],
+   "unlisted": [
+    "Spicy"
+   ],
+   "source": "The Spice Girls."
+  },
+  {
+   "id": 26,
+   "prompt": "Name the six main friends in the TV show Friends.",
+   "entries": [
+    [
+     "Rachel"
+    ],
+    [
+     "Monica"
+    ],
+    [
+     "Phoebe"
+    ],
+    [
+     "Joey"
+    ],
+    [
+     "Chandler"
+    ],
+    [
+     "Ross"
+    ]
+   ],
+   "unlisted": [
+    "Gunther",
+    "Janice"
+   ],
+   "source": "Friends (NBC, 1994–2004): the six main characters."
+  },
+  {
+   "id": 27,
+   "prompt": "Name the seven Harry Potter books (the subtitle is enough).",
+   "entries": [
+    [
+     "Philosopher's Stone",
+     "Sorcerer's Stone",
+     "Harry Potter and the Philosopher's Stone",
+     "Harry Potter and the Sorcerer's Stone"
+    ],
+    [
+     "Chamber of Secrets",
+     "Harry Potter and the Chamber of Secrets"
+    ],
+    [
+     "Prisoner of Azkaban",
+     "Harry Potter and the Prisoner of Azkaban"
+    ],
+    [
+     "Goblet of Fire",
+     "Harry Potter and the Goblet of Fire"
+    ],
+    [
+     "Order of the Phoenix",
+     "Harry Potter and the Order of the Phoenix"
+    ],
+    [
+     "Half-Blood Prince",
+     "Harry Potter and the Half-Blood Prince"
+    ],
+    [
+     "Deathly Hallows",
+     "Harry Potter and the Deathly Hallows"
+    ]
+   ],
+   "unlisted": [
+    "Cursed Child",
+    "Fantastic Beasts"
+   ],
+   "source": "J.K. Rowling's seven Harry Potter novels."
+  },
+  {
+   "id": 28,
+   "prompt": "Name the six original Avengers from the 2012 movie.",
+   "entries": [
+    [
+     "Iron Man",
+     "Tony Stark"
+    ],
+    [
+     "Captain America",
+     "Steve Rogers"
+    ],
+    [
+     "Thor"
+    ],
+    [
+     "Hulk",
+     "Bruce Banner"
+    ],
+    [
+     "Black Widow",
+     "Natasha Romanoff"
+    ],
+    [
+     "Hawkeye",
+     "Clint Barton"
+    ]
+   ],
+   "unlisted": [
+    "Spider-Man",
+    "Black Panther",
+    "Ant-Man"
+   ],
+   "source": "The Avengers (Marvel Studios, 2012)."
+  },
+  {
+   "id": 29,
+   "prompt": "Name the world's five oceans.",
+   "entries": [
+    [
+     "Pacific"
+    ],
+    [
+     "Atlantic"
+    ],
+    [
+     "Indian"
+    ],
+    [
+     "Southern",
+     "Antarctic"
+    ],
+    [
+     "Arctic"
+    ]
+   ],
+   "unlisted": [
+    "Mediterranean",
+    "Caribbean"
+   ],
+   "source": "NOAA: the five ocean basins."
   }
  ],
  "seconds": {

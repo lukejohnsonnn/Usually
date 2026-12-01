@@ -33058,6 +33058,1435 @@
    "finale": false,
    "source": "USDA FAS (Dec 2025) via Nasdaq/Barchart: world 2025/26 coffee output 178.8 million bags, Arabica 95.5 million (~53%)",
    "sourceUrl": "https://www.nasdaq.com/articles/coffee-prices-fall-usda-predicts-6-increase-global-coffee-production"
+  },
+  {
+   "id": 451,
+   "kind": "guess",
+   "category": "Food",
+   "text": "What % of the world's honey is made in China?",
+   "answer": 25,
+   "note": "About a quarter — more than any other country by far. Türkiye is a distant second.",
+   "finale": false,
+   "source": "FAOSTAT via Helgi Library: China 25.2% of world natural honey production (2022)",
+   "sourceUrl": "https://www.helgilibrary.com/charts/which-country-produces-the-most-honey/"
+  },
+  {
+   "id": 452,
+   "kind": "guess",
+   "category": "Tech",
+   "text": "What % of the world's smartphones run Android?",
+   "answer": 72,
+   "note": "72% — iPhones make up nearly all the rest.",
+   "finale": false,
+   "source": "StatCounter Global Stats, mobile OS market share worldwide, Oct 2026: Android 72.36%, iOS 27.61%",
+   "sourceUrl": "https://gs.statcounter.com/os-market-share/mobile/worldwide"
+  },
+  {
+   "id": 453,
+   "kind": "guess",
+   "category": "Body",
+   "text": "Of the 206 bones in an adult's body, what % are in the skull?",
+   "answer": 11,
+   "note": "22 bones — 8 in the cranium and 14 in the face.",
+   "finale": false,
+   "source": "Standard human anatomy: 22 skull bones (8 cranial, 14 facial) of 206 in the adult skeleton",
+   "sourceUrl": "https://www.britannica.com/science/skull"
+  },
+  {
+   "id": 454,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "What % of the athletes at the Paris 2024 Olympics were women?",
+   "answer": 50,
+   "note": "Exactly half — the first Olympics with full gender parity. In 1900 it was 2%.",
+   "finale": false,
+   "source": "IOC: Paris 2024 was the first Olympic Games with full gender parity, 50% female and 50% male athletes",
+   "sourceUrl": "https://www.olympics.com/ioc/gender-equality"
+  },
+  {
+   "id": 455,
+   "kind": "guess",
+   "category": "Food",
+   "text": "What % of the world's saffron is grown in Iran?",
+   "answer": 90,
+   "note": "About 9 in 10 strands of the world's priciest spice.",
+   "finale": false,
+   "source": "United Nations: Iran produces about 85–90% of the world's saffron",
+   "sourceUrl": "https://www.un.org/en/node/241367"
+  },
+  {
+   "id": 456,
+   "kind": "guess",
+   "category": "Money",
+   "text": "What % of the world's economy (GDP) is the United States?",
+   "answer": 26,
+   "note": "About $32.6 trillion of a $128 trillion world economy in 2026.",
+   "finale": false,
+   "source": "IMF World Economic Outlook, Oct 2026: US GDP $32.64tn of world $128.0tn (~26%)",
+   "sourceUrl": "https://www.visualcapitalist.com/the-128-trillion-global-economy-in-2026/"
+  },
+  {
+   "id": 457,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "What % of all the insect species ever described are beetles?",
+   "answer": 40,
+   "note": "About 400,000 kinds of beetle — roughly 1 in 4 of all known animal species.",
+   "finale": false,
+   "source": "Natural History Museum (London): beetles make up around 40% of the total insects described",
+   "sourceUrl": "https://www.nhm.ac.uk/discover/news/2024/august/tropical-beetles-unknown-to-science-at-higher-risk-of-extinction.html"
+  },
+  {
+   "id": 458,
+   "kind": "guess",
+   "category": "Health",
+   "text": "What % of all deaths worldwide are caused by heart disease?",
+   "answer": 16,
+   "note": "About 9 million deaths a year — the world's biggest killer for over 20 years.",
+   "finale": false,
+   "source": "WHO global health estimates: ischaemic heart disease responsible for about 16% of the world's total deaths",
+   "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/the-top-10-causes-of-death"
+  },
+  {
+   "id": 459,
+   "kind": "guess",
+   "category": "Food",
+   "text": "What % of the world's tea is grown in China?",
+   "answer": 50,
+   "note": "About half — India is second with around a fifth.",
+   "finale": false,
+   "source": "FAO Intergovernmental Group on Tea: China accounts for nearly 50% of world tea production",
+   "sourceUrl": "https://www.fao.org/markets-and-trade/commodities-overview/tea/en/"
+  },
+  {
+   "id": 460,
+   "kind": "guess",
+   "category": "Tech",
+   "text": "What % of the world's chip-foundry business does TSMC have?",
+   "answer": 73,
+   "note": "Nearly three-quarters — Samsung is second with about 6%.",
+   "finale": false,
+   "source": "TrendForce, 2Q26: TSMC 72.5% of foundry revenue (Counterpoint: 73%)",
+   "sourceUrl": "https://www.trendforce.com/presscenter/news/20260909-13225.html"
+  },
+  {
+   "id": 461,
+   "kind": "guess",
+   "category": "Health",
+   "text": "What % of the world's adults use tobacco?",
+   "answer": 20,
+   "note": "1 in 5 — about 1.2 billion people, down from 1.38 billion in 2000.",
+   "finale": false,
+   "source": "WHO global report on trends in prevalence of tobacco use 2000–2024: 1 in 5 adults, 1.2 billion users in 2024",
+   "sourceUrl": "https://www.who.int/news/item/06-10-2025-who-tobacco-trends-report-1-in-5-adults-still-addicted-to-tobacco"
+  },
+  {
+   "id": 462,
+   "kind": "guess",
+   "category": "Society",
+   "text": "What % of the world's people live in a country they weren't born in?",
+   "answer": 4,
+   "note": "About 281 million people — just 3.6% of humanity.",
+   "finale": false,
+   "source": "IOM World Migration Report 2024: 281 million international migrants, 3.6% of the global population",
+   "sourceUrl": "https://news.un.org/en/story/2024/05/1149426"
+  },
+  {
+   "id": 463,
+   "kind": "guess",
+   "category": "Food",
+   "text": "What % of the world's greenhouse gas emissions come from producing, transporting and eating food?",
+   "answer": 34,
+   "note": "About a third — methane from livestock and rice is the biggest single part.",
+   "finale": false,
+   "source": "Crippa et al., Nature Food 2021: food systems 34% of global anthropogenic GHG emissions (2015)",
+   "sourceUrl": "https://www.fao.org/newsroom/detail/Food-systems-account-for-more-than-one-third-of-global-greenhouse-gas-emissions"
+  },
+  {
+   "id": 464,
+   "kind": "guess",
+   "category": "Business",
+   "text": "In 2025, what % of the world's new ship orders went to Chinese shipyards?",
+   "answer": 63,
+   "note": "South Korea was second with 21%.",
+   "finale": false,
+   "source": "Clarksons via SteelOrbis: China 63% of global new shipbuilding orders (CGT) in 2025",
+   "sourceUrl": "https://www.steelorbis.com/steel-news/latest-news/china-claims-63-of-new-shipbuilding-orders-globally-in-2025-1428444.htm"
+  },
+  {
+   "id": 465,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "What % of the world's wild tigers live in India?",
+   "answer": 75,
+   "note": "3,682 tigers in India's last count — double what it had in 2006.",
+   "finale": false,
+   "source": "India's National Tiger Conservation Authority (2022 census): 3,682 tigers, about 75% of the world's wild tigers",
+   "sourceUrl": "https://www.business-standard.com/india-news/india-has-3682-tigers-home-to-75-of-global-numbers-tiger-census-data-123072900501_1.html"
+  },
+  {
+   "id": 466,
+   "kind": "guess",
+   "category": "Body",
+   "text": "Your brain is about 2% of your weight. What % of your body's oxygen does it use?",
+   "answer": 20,
+   "note": "About a fifth — it burns energy even while you sleep.",
+   "finale": false,
+   "source": "Brain uses about 20% of the body's oxygen and energy at rest (Raichle & Gusnard, PNAS 2002; Scientific American)",
+   "sourceUrl": "https://www.scientificamerican.com/article/why-does-the-brain-need-s/"
+  },
+  {
+   "id": 467,
+   "kind": "guess",
+   "category": "Business",
+   "text": "What % of the world's steel is made in China?",
+   "answer": 52,
+   "note": "961 million tonnes in 2025 — India was second with 165 million.",
+   "finale": false,
+   "source": "worldsteel, 2025 crude steel production: China 960.8 Mt of 1,849.4 Mt world total",
+   "sourceUrl": "https://worldsteel.org/media/press-releases/2026/december-2025-crude-steel-production-2025-global-crude-steel-production/"
+  },
+  {
+   "id": 468,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "In top-level football (soccer), what % of penalty kicks are scored?",
+   "answer": 82,
+   "note": "About 4 in 5 — the keeper saves most of the rest.",
+   "finale": false,
+   "source": "Study of European men's competitions over 11 seasons: in-game penalty conversion 82% (PMC 2024)",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11627389/"
+  },
+  {
+   "id": 469,
+   "kind": "guess",
+   "category": "Money",
+   "text": "Of all the gold ever mined, what % is held by central banks?",
+   "answer": 17,
+   "note": "About 38,600 tonnes, worth around $5 trillion.",
+   "finale": false,
+   "source": "World Gold Council market primer: central banks and official institutions hold 17% of above-ground gold",
+   "sourceUrl": "https://www.gold.org/goldhub/research/market-primer/gold-market-primer-market-size-and-structure"
+  },
+  {
+   "id": 470,
+   "kind": "guess",
+   "category": "Clothes",
+   "text": "In 2025, what % of the world's clothing exports came from China?",
+   "answer": 27,
+   "note": "Still #1 by far — but down from about 30% a year earlier.",
+   "finale": false,
+   "source": "WTO data via trade reports: China 27.3% of global apparel exports in 2025",
+   "sourceUrl": "https://www.modaes.com/global/markets/the-fashion-factory-china-loses-ground-and-sees-its-global-export-share-drop-by-23-points"
+  },
+  {
+   "id": 471,
+   "kind": "guess",
+   "category": "Tech",
+   "text": "What % of the world's electronic waste is properly collected and recycled?",
+   "answer": 22,
+   "note": "Only 22% of 62 million tonnes — the rest is dumped, burned or handled informally.",
+   "finale": false,
+   "source": "UN Global E-waste Monitor 2024: 22.3% of 62 million tonnes formally collected and recycled (2022)",
+   "sourceUrl": "https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling"
+  },
+  {
+   "id": 472,
+   "kind": "guess",
+   "category": "Money",
+   "text": "What % of the world's billionaires are American?",
+   "answer": 29,
+   "note": "989 of 3,428 on Forbes' 2026 list — a record. China is next with 610.",
+   "finale": false,
+   "source": "Forbes World's Billionaires 2026: 989 US billionaires of 3,428 worldwide",
+   "sourceUrl": "https://www.trillionairedaily.com/people/2026/05/2026-05-09-forbes-989-us-billionaires-2026-record-tally"
+  },
+  {
+   "id": 473,
+   "kind": "guess",
+   "category": "Nature",
+   "text": "What % of Earth's volcanic activity happens underwater?",
+   "answer": 75,
+   "note": "About three-quarters — most of it along mid-ocean ridges no one ever sees.",
+   "finale": false,
+   "source": "NOAA Ocean Explorer: approximately three-quarters of all volcanic activity on Earth occurs underwater",
+   "sourceUrl": "https://oceanexplorer.noaa.gov/?p=1745"
+  },
+  {
+   "id": 474,
+   "kind": "guess",
+   "category": "Space",
+   "text": "Thanks to the Moon's wobble, what % of its surface can we see from Earth over time?",
+   "answer": 59,
+   "note": "We only ever face one side — but the wobble shows us a bit extra.",
+   "finale": false,
+   "source": "NASA: taking libration into account, the Moon presents about 59% of its surface to Earth",
+   "sourceUrl": "https://svs.gsfc.nasa.gov/10836"
+  },
+  {
+   "id": 475,
+   "kind": "guess",
+   "category": "Science",
+   "text": "What % of the air we breathe is nitrogen?",
+   "answer": 78,
+   "note": "78% — oxygen is only about 21%.",
+   "finale": false,
+   "source": "NOAA JetStream: nitrogen 78.084% of dry air",
+   "sourceUrl": "https://www.noaa.gov/jetstream/atmosphere"
+  },
+  {
+   "id": 476,
+   "kind": "guess",
+   "category": "Space",
+   "text": "What % of the planets in our Solar System have rings?",
+   "answer": 50,
+   "note": "4 of 8 — Jupiter, Saturn, Uranus and Neptune. Saturn's are just the brightest.",
+   "finale": false,
+   "source": "NASA: all four giant planets (Jupiter, Saturn, Uranus, Neptune) have ring systems",
+   "sourceUrl": "https://science.nasa.gov/saturn/"
+  },
+  {
+   "id": 477,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "What % of NBA players come from outside the US?",
+   "answer": 25,
+   "note": "A record 135 international players from 43 countries opened the 2025–26 season.",
+   "finale": false,
+   "source": "NBA: record 135 international players on 2025–26 opening-night rosters (~540 players)",
+   "sourceUrl": "https://pr.nba.com/international-players-2025-26-nba-rosters/"
+  },
+  {
+   "id": 478,
+   "kind": "guess",
+   "category": "Music",
+   "text": "What % of recorded-music money still comes from physical formats like vinyl and CDs?",
+   "answer": 17,
+   "note": "16.6% in 2025 — vinyl keeps growing even as CDs fade.",
+   "finale": false,
+   "source": "IFPI Global Music Report 2026: physical 16.6% of global recorded music revenue in 2025",
+   "sourceUrl": "https://www.billboard.com/pro/ifpi-report-2026-global-music-revenues-30-billion/"
+  },
+  {
+   "id": 479,
+   "kind": "guess",
+   "category": "Nature · Finale",
+   "text": "In the biggest coral bleaching event on record, what % of the world's reefs were hit by bleaching-level heat?",
+   "answer": 84,
+   "note": "2023–2025: reefs in at least 83 countries. The previous record was 68%.",
+   "finale": true,
+   "source": "NOAA Coral Reef Watch: ~84.4% of the world's coral reef area experienced bleaching-level heat stress (Jan 2023–Sept 2025)",
+   "sourceUrl": "https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025"
+  },
+  {
+   "id": 480,
+   "kind": "guess",
+   "category": "Tech · Finale",
+   "text": "What % of all web traffic now comes from bots, not humans?",
+   "answer": 51,
+   "note": "In 2024 bots overtook humans for the first time in a decade.",
+   "finale": true,
+   "source": "Imperva 2025 Bad Bot Report: automated traffic 51% of all web traffic in 2024",
+   "sourceUrl": "https://www.imperva.com/resources/resource-library/reports/2025-bad-bot-report/"
+  },
+  {
+   "id": 481,
+   "kind": "guess",
+   "category": "Sports · Finale",
+   "text": "Of the men's Wimbledon titles from 2003 to 2025, what % were won by Federer, Nadal, Djokovic or Murray?",
+   "answer": 86,
+   "note": "19 of 22 — Alcaraz (twice) and Sinner won the rest. 2020 was cancelled.",
+   "finale": true,
+   "source": "Wimbledon men's singles champions 2003–2025: Federer 8, Djokovic 7, Nadal 2, Murray 2; Alcaraz 2, Sinner 1",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen%27s_singles_champions"
+  },
+  {
+   "id": 482,
+   "kind": "guess",
+   "category": "Space · Finale",
+   "text": "What % of the universe is made of dark energy?",
+   "answer": 68,
+   "note": "About 68% — dark matter is 27%, and everything we can see is just 5%.",
+   "finale": true,
+   "source": "NASA: dark energy makes up about 68% of the universe, dark matter about 27%",
+   "sourceUrl": "https://science.nasa.gov/dark-energy/"
+  },
+  {
+   "id": 483,
+   "kind": "guess",
+   "category": "Music · Finale",
+   "text": "Of the 200 million songs on streaming services, what % got 1,000 plays or fewer in a year?",
+   "answer": 87,
+   "note": "About 175 million tracks — and 93 million got 10 plays or fewer.",
+   "finale": true,
+   "source": "Luminate 2024 Year-End Report: ~87% of ~202 million tracks had 1,000 or fewer plays",
+   "sourceUrl": "https://www.musicbusinessworldwide.com/there-are-now-more-than-200m-tracks-on-audio-streaming-services-nearly-100m-of-them-attracted-no-more-than-10-plays-each/"
+  },
+  {
+   "id": 484,
+   "kind": "guess",
+   "category": "Animals · Finale",
+   "text": "What % of the world's wild elephants live in Africa?",
+   "answer": 89,
+   "note": "About 415,000 African elephants vs 40–50,000 Asian elephants.",
+   "finale": true,
+   "source": "IUCN African Elephant Status Report (~415,000) and WWF (40–50,000 Asian elephants): Africa ~89% of the total",
+   "sourceUrl": "https://wwf.panda.org/knowledge_hub/endangered_species/elephants"
+  },
+  {
+   "id": 485,
+   "kind": "guess",
+   "category": "Sports · Finale",
+   "text": "Of all the men's World Cups ever played, what % were won by the host country?",
+   "answer": 27,
+   "note": "6 of 22 — Uruguay, Italy, England, West Germany, Argentina and France.",
+   "finale": true,
+   "source": "FIFA World Cup history 1930–2022: hosts won in 1930, 1934, 1966, 1974, 1978 and 1998",
+   "sourceUrl": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+   "id": 486,
+   "kind": "text",
+   "category": "Nature",
+   "text": "Name the #1 tallest mountain in the world.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Mount Everest",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Mount Everest",
+      "Everest",
+      "Sagarmatha",
+      "Chomolungma"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "K2",
+      "Mount Godwin-Austen"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Kangchenjunga",
+      "Kanchenjunga"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Lhotse"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Makalu"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Cho Oyu"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Dhaulagiri"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Manaslu"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Nanga Parbat"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Annapurna"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Kilimanjaro",
+    "Mont Blanc",
+    "Denali",
+    "Aconcagua"
+   ],
+   "source": "The 14 eight-thousanders by height (Britannica)",
+   "sourceUrl": "https://www.britannica.com/place/Mount-Everest"
+  },
+  {
+   "id": 487,
+   "kind": "text",
+   "category": "Pop culture",
+   "text": "Name the #1 most-subscribed YouTube channel.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "MrBeast",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "MrBeast",
+      "Mr Beast",
+      "Jimmy Donaldson"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "T-Series",
+      "TSeries"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Cocomelon"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "SET India",
+      "Sony Entertainment Television"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Vlad and Niki"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Stokes Twins"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Kids Diana Show",
+      "Diana"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "KIMPRO"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Like Nastya",
+      "Nastya"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Alejo Igoa"
+     ]
+    }
+   ],
+   "unlisted": [
+    "PewDiePie",
+    "YouTube Movies"
+   ],
+   "source": "vidIQ, top 10 most-subscribed YouTube channels (Nov 28–29, 2026)",
+   "sourceUrl": "https://vidiq.com/youtube-stats/top/10/"
+  },
+  {
+   "id": 488,
+   "kind": "text",
+   "category": "Science",
+   "text": "Name the #1 most common gas in the air (dry air).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Nitrogen",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Nitrogen",
+      "N2"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Oxygen",
+      "O2"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Argon"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Carbon dioxide",
+      "CO2"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Neon"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Helium"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Methane"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Krypton"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Hydrogen",
+    "Water vapor"
+   ],
+   "source": "NOAA JetStream: composition of dry air by volume",
+   "sourceUrl": "https://www.noaa.gov/jetstream/atmosphere"
+  },
+  {
+   "id": 489,
+   "kind": "text",
+   "category": "Sports",
+   "text": "Name the #1 most valuable football (soccer) club in the world (Forbes 2026).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Real Madrid",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Real Madrid"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Barcelona",
+      "Barca",
+      "FC Barcelona"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Manchester United",
+      "Man United",
+      "Man Utd"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Liverpool"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Paris Saint-Germain",
+      "PSG",
+      "Paris"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Bayern Munich",
+      "Bayern"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Manchester City",
+      "Man City"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Arsenal"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Chelsea"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Tottenham Hotspur",
+      "Tottenham",
+      "Spurs"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Juventus",
+    "AC Milan",
+    "Inter Miami"
+   ],
+   "source": "Forbes, The World's Most Valuable Soccer Teams 2026",
+   "sourceUrl": "https://www.forbes.com/sites/justinteitelbaum/2026/05/29/the-worlds-most-valuable-soccer-teams-2026/"
+  },
+  {
+   "id": 490,
+   "kind": "text",
+   "category": "Space",
+   "text": "Name the #1 brightest star in the night sky (not counting the Sun).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Sirius",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Sirius",
+      "Dog Star"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Canopus"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Alpha Centauri",
+      "Rigil Kentaurus"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Arcturus"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Vega"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Capella"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Rigel"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Procyon"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Achernar"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Betelgeuse"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Polaris",
+    "North Star"
+   ],
+   "source": "List of brightest stars by apparent magnitude (Britannica / Wikipedia)",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_brightest_stars"
+  },
+  {
+   "id": 491,
+   "kind": "text",
+   "category": "Travel",
+   "text": "Name the #1 most-visited museum in the world (2025).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Louvre",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Louvre",
+      "The Louvre"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Vatican Museums",
+      "Vatican"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "National Museum of Korea"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "British Museum"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Metropolitan Museum of Art",
+      "The Met",
+      "Met"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "State Russian Museum",
+      "Russian Museum"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "National Museum of Anthropology"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Shanghai Museum East",
+      "Shanghai Museum"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Tate Modern"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "National Gallery"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Smithsonian",
+    "Uffizi"
+   ],
+   "source": "The Art Newspaper annual survey of museum attendance, 2025 (via Artforum)",
+   "sourceUrl": "https://www.artforum.com/news/the-louvre-is-still-the-worlds-most-visited-museum-in-2025-1234746867/"
+  },
+  {
+   "id": 492,
+   "kind": "text",
+   "category": "Travel",
+   "text": "Name the #1 tallest building in the world.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Burj Khalifa",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Burj Khalifa"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Merdeka 118"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Shanghai Tower"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Abraj Al-Bait",
+      "Makkah Royal Clock Tower",
+      "Mecca Clock Tower"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Ping An Finance Centre",
+      "Ping An"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Lotte World Tower"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "One World Trade Center",
+      "Freedom Tower"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Guangzhou CTF Finance Centre"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Tianjin CTF Finance Centre"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "CITIC Tower",
+      "China Zun"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Taipei 101"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Empire State Building",
+    "Eiffel Tower",
+    "Jeddah Tower"
+   ],
+   "source": "CTBUH, the world's tallest completed buildings",
+   "sourceUrl": "https://www.skyscrapercenter.com/buildings"
+  },
+  {
+   "id": 493,
+   "kind": "text",
+   "category": "Science",
+   "text": "Name the #1 most common element in Earth's crust.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Oxygen",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Oxygen"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Silicon"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Aluminium",
+      "Aluminum"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Iron"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Calcium"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Sodium"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Magnesium"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Potassium"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Gold",
+    "Carbon"
+   ],
+   "source": "USGS: abundance of elements in Earth's crust by mass",
+   "sourceUrl": "https://pubs.usgs.gov/fs/2002/fs087-02/"
+  },
+  {
+   "id": 494,
+   "kind": "text",
+   "category": "Music",
+   "text": "Name the #1 most-streamed song on Spotify of all time.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Blinding Lights",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Blinding Lights"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Shape of You"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Sweater Weather"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Starboy"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "As It Was"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Someone You Loved"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "One Dance"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Sunflower"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Perfect"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Stay"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Despacito",
+    "Bohemian Rhapsody"
+   ],
+   "source": "Spotify all-time most-streamed songs, late 2026 (rank100 / Chartmasters)",
+   "sourceUrl": "https://chartmasters.org/most-streamed-songs-spotify/"
+  },
+  {
+   "id": 495,
+   "kind": "text",
+   "category": "Space",
+   "text": "Name the #1 largest planet in the Solar System.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Jupiter",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Jupiter"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Saturn"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Uranus"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Neptune"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Earth"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Venus"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Mars"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Mercury"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Pluto",
+    "Sun"
+   ],
+   "source": "NASA planetary fact sheets: planets by diameter",
+   "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+  },
+  {
+   "id": 496,
+   "kind": "text",
+   "category": "Movies",
+   "text": "Name the #1 highest-grossing film of 2025 worldwide.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Ne Zha 2",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Ne Zha 2",
+      "Nezha 2"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Zootopia 2"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Avatar: Fire and Ash",
+      "Avatar 3",
+      "Fire and Ash"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Lilo & Stitch",
+      "Lilo and Stitch"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "A Minecraft Movie",
+      "Minecraft Movie",
+      "Minecraft"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Jurassic World Rebirth",
+      "Jurassic World"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Superman",
+    "Wicked"
+   ],
+   "source": "The Numbers / Wikipedia 2025 in film: worldwide box office for 2025 releases",
+   "sourceUrl": "https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2025"
+  },
+  {
+   "id": 497,
+   "kind": "text",
+   "category": "Travel",
+   "text": "Name the #1 country with the most UNESCO World Heritage Sites.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Italy",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Italy"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "China"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "France"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Germany"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Spain"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "India"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Greece",
+    "Egypt"
+   ],
+   "source": "UNESCO World Heritage List after the 48th session (July 2026): Italy 62, China 61, France 56, Germany 55, Spain 50, India 44",
+   "sourceUrl": "https://qz.com/unesco-world-heritage-sites-top-countries"
+  },
+  {
+   "id": 498,
+   "kind": "text",
+   "category": "Science",
+   "text": "Name the #1 most common element in the universe.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Hydrogen",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Hydrogen"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Helium"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Oxygen"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Carbon"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Neon"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Iron"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Nitrogen"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Silicon"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Magnesium"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Sulfur",
+      "Sulphur"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Gold",
+    "Water"
+   ],
+   "source": "Abundance of the chemical elements by mass (Milky Way), Wikipedia / NASA",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements"
+  },
+  {
+   "id": 499,
+   "kind": "text",
+   "category": "Body",
+   "text": "Name the #1 longest bone in the human body.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Femur",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Femur",
+      "Thigh bone",
+      "Thighbone"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Tibia",
+      "Shin bone",
+      "Shinbone"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Fibula"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Humerus"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Ulna"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Radius"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Spine",
+    "Skull"
+   ],
+   "source": "Human anatomy: longest bones of the body (femur, tibia, fibula, humerus, ulna, radius)",
+   "sourceUrl": "https://www.britannica.com/science/femur"
   }
  ]
 }
