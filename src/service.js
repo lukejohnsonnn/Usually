@@ -225,8 +225,12 @@ export function createService({ store, bank, now = () => new Date(), overrides =
       score: play.score,
       maxScore: MAX_SCORE,
       completed: Boolean(play.completedAt),
-      // hints come from the live bank, so one added mid-day reaches plays already under way
-      questions: play.snapshot.map((q) => publicQuestion(byId.get(q.id)?.hint ? { ...q, hint: byId.get(q.id).hint } : q)),
+      // wording and hints come from the live bank, so a clarified question or a hint added
+      // mid-day reaches plays already under way; answers still come from the play's own copy
+      questions: play.snapshot.map((q) => {
+        const live = byId.get(q.id);
+        return publicQuestion(live ? { ...q, text: live.text, hint: live.hint } : q);
+      }),
       results: play.results,
     };
   }
