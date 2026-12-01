@@ -535,3 +535,6 @@ body::before {
   :root { --max: 600px; }
   .question { font-size: 23px; }
 }
+
+/* home: a small dedication under the footer links */
+.dedication { margin: -6px 0 18px; text-align: center; font-size: 11px; letter-spacing: 0.08em; color: var(--muted); opacity: .7; }
