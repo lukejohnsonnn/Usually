@@ -176,7 +176,8 @@ function renderHome() {
       action,
       h("button", { class: "btn ghost past-btn", onclick: renderArchive }, "Past games")),
     state.hunt && huntCard(state.hunt),
-    footer()));
+    footer(),
+    h("p", { class: "dedication" }, "Dedicated to HCU")));
 }
 
 // ---------------------------------------------------------------- hive hunt
