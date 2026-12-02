@@ -25430,7 +25430,8 @@
    "note": null,
    "finale": false,
    "source": "US EPA, Facts and Figures about the Great Lakes: 21% of the world's surface fresh water",
-   "sourceUrl": "https://www.epa.gov/greatlakes/facts-and-figures-about-great-lakes"
+   "sourceUrl": "https://www.epa.gov/greatlakes/facts-and-figures-about-great-lakes",
+   "retired": true
   },
   {
    "id": 350,
@@ -28699,7 +28700,8 @@
    "unlisted": [
     "Nile",
     "Amazon"
-   ]
+   ],
+   "retired": true
   },
   {
    "id": 387,
@@ -30849,7 +30851,8 @@
    "unlisted": [
     "Sydney",
     "Melbourne"
-   ]
+   ],
+   "retired": true
   },
   {
    "id": 395,
@@ -32703,7 +32706,8 @@
    "note": "16 of 68 titles since 1958 — still the record, though Ferrari's last came in 2008.",
    "finale": false,
    "source": "Autosport / Wikipedia, List of Formula One World Constructors' Champions: Ferrari 16 titles; 68 championships awarded 1958–2025",
-   "sourceUrl": "https://www.autosport.com/f1/news/154928/which-f1-team-has-the-most-constructors-titles"
+   "sourceUrl": "https://www.autosport.com/f1/news/154928/which-f1-team-has-the-most-constructors-titles",
+   "retired": true
   },
   {
    "id": 440,
@@ -34643,6 +34647,183 @@
    "finale": false,
    "source": "NASA: the Sun contains 99.86% of the mass in the Solar System",
    "sourceUrl": "https://science.nasa.gov/sun/facts/"
+  },
+  {
+   "kind": "guess",
+   "category": "Tech",
+   "text": "What % of everyone on Earth uses WhatsApp each month?",
+   "answer": 37,
+   "note": "More than 3 billion people — over a third of humanity.",
+   "finale": false,
+   "source": "Meta Q1 2025 earnings call: WhatsApp has more than 3 billion monthly users; world population ~8.2 billion",
+   "sourceUrl": "https://www.statista.com/statistics/258749/number-of-monthly-active-whatsapp-users/",
+   "id": 513
+  },
+  {
+   "kind": "text",
+   "category": "Pop culture",
+   "text": "Name the #1 most-followed person on Instagram.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Cristiano Ronaldo",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Cristiano Ronaldo",
+      "Ronaldo",
+      "CR7",
+      "Cristiano"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Lionel Messi",
+      "Messi",
+      "Leo Messi"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Selena Gomez",
+      "Selena"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Kylie Jenner",
+      "Kylie"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Dwayne Johnson",
+      "The Rock",
+      "Dwayne 'The Rock' Johnson"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Ariana Grande",
+      "Ariana"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Kim Kardashian",
+      "Kim K"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Beyoncé",
+      "Beyonce"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Khloé Kardashian",
+      "Khloe Kardashian",
+      "Khloe"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Instagram",
+    "Taylor Swift",
+    "Justin Bieber"
+   ],
+   "source": "Most-followed Instagram accounts, Nov 2026 (owlstat / instastatistics): Ronaldo ~680M, Messi ~517M, Selena Gomez ~400M, then Kylie Jenner, Dwayne Johnson, Ariana Grande, Kim Kardashian, Beyoncé, Khloé Kardashian (excluding @instagram)",
+   "sourceUrl": "https://owlstat.io/most-followed-instagram-accounts/",
+   "id": 514
+  },
+  {
+   "kind": "guess",
+   "category": "Sports",
+   "text": "Of all the Formula 1 races ever held, what % were won by Ferrari?",
+   "answer": 22,
+   "note": "248 wins from about 1,150 Grands Prix since 1950 — still more than any other team.",
+   "finale": false,
+   "source": "Formula1.com / Crash.net: Ferrari 248 Grand Prix wins at the end of 2025; 1,149 world championship Grands Prix held 1950–2025",
+   "sourceUrl": "https://www.crash.net/f1/news/1100422/1/ferraris-250-f1-victories-which-driver-and-circuit-tops-scuderias-win-list",
+   "id": 515
+  },
+  {
+   "kind": "text",
+   "category": "Sports",
+   "text": "Name the #1 country with the most men's FIFA World Cup wins.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Brazil",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Brazil"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Germany",
+      "West Germany"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Italy"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Argentina"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "France"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Uruguay"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "England"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Spain"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Netherlands",
+    "Portugal",
+    "Mexico"
+   ],
+   "source": "FIFA World Cup winners 1930–2022: Brazil 5, Germany 4, Italy 4, Argentina 3, France 2, Uruguay 2, England 1, Spain 1",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
+   "id": 516
   }
  ]
 }
