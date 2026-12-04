@@ -1,7 +1,7 @@
 // Honeydle client. Vanilla ES modules, no build step.
 import { Honeycomb } from "./honeycomb.js";
 import { HoneyJar } from "./jar.js";
-import { GUESS_SECONDS, JAR_FULL, ROUNDS, TEXT_SECONDS, beeForRound, formatPct, isRuby, secondsFor, tierByName } from "./rules.js";
+import { GUESS_SECONDS, JAR_FULL, ROUNDS, TEXT_SECONDS, beeForRound, dayNumber, formatPct, isRuby, secondsFor, tierByName } from "./rules.js";
 
 // ---------------------------------------------------------------- utilities
 const $app = document.getElementById("app");
@@ -171,7 +171,7 @@ function renderHome() {
       statCard(stats?.streak ?? 0, "Streak"), statCard(stats?.games ?? 0, "Games"), statCard(stats?.best, "Best"), statCard(stats?.avg, "Avg")),
     crewRow,
     h("section", { class: "card daily-card" },
-      h("p", { class: "kicker" }, "Today's Daily · 7 rounds"),
+      h("p", { class: "kicker" }, state.date ? `Daily #${dayNumber(state.date)} · 7 rounds` : "Today's Daily · 7 rounds"),
       h("h2", {}, "Seven prompts, the same for everyone. One run a day."),
       action,
       h("button", { class: "btn ghost past-btn", onclick: renderArchive }, "Past games")),

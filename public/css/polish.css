@@ -1,0 +1,77 @@
+/* Honeydle polish layer: more hive, more honey. Loaded after app.css. */
+
+/* ---------- the hive behind everything ---------- */
+body {
+  /* warm honey light from above, then a faint honeycomb you only notice on a second look */
+  background-image:
+    radial-gradient(120% 60% at 50% -10%, rgba(255, 176, 0, 0.13), transparent 60%),
+    radial-gradient(80% 40% at 50% 110%, rgba(180, 83, 9, 0.10), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66zm0 0v34' fill='none' stroke='%23ffd60a' stroke-opacity='0.045' stroke-width='1.2'/%3E%3C/svg%3E");
+  background-size: auto, auto, 56px 100px;
+  background-attachment: fixed, fixed, fixed;
+}
+
+/* ---------- masthead: honey dripping off the rule ---------- */
+.masthead::after {
+  width: 132px; height: 11px; margin: 10px auto 0; opacity: 1; background: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 6' shape-rendering='crispEdges'%3E%3Cpath fill='%23cf9a06' d='M0 0h56v1H0z'/%3E%3Cpath fill='%23ffd60a' d='M0 1h56v1H0zM6 2h2v1H6zM17 2h3v2h-3zM18 4h1v1h-1zM31 2h2v1h-2zM40 2h3v3h-3zM41 5h1v1h-1zM50 2h2v1h-2z'/%3E%3C/svg%3E");
+  background-size: 100% 100%; image-rendering: pixelated;
+  filter: drop-shadow(0 0 6px rgba(255, 200, 0, 0.35));
+}
+.dateline { color: var(--soft); }
+
+/* ---------- stats: little jars filling with honey ---------- */
+.stat { position: relative; }
+.stat::before { /* honey settled in the bottom of each little jar */
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 46%; pointer-events: none;
+  background: linear-gradient(to top, rgba(255, 176, 0, 0.28), rgba(255, 176, 0, 0.12));
+  box-shadow: inset 0 2px 0 rgba(255, 214, 10, 0.45);
+}
+.stat .v, .stat .l { position: relative; }
+
+/* ---------- the Daily card is the hero ---------- */
+.daily-card {
+  position: relative; overflow: visible;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(255, 190, 0, 0.14), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='50' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66zm0 0v34' fill='none' stroke='%23ffd60a' stroke-opacity='0.07' stroke-width='2'/%3E%3C/svg%3E"),
+    #0c0a04;
+  border-image: var(--px-cardgold) / 6px;
+  box-shadow: 0 0 0 1px rgba(255, 214, 10, 0.08), 0 10px 40px -12px rgba(255, 176, 0, 0.35);
+  padding-top: 26px;
+}
+.daily-card::before { /* honey running down from the top edge */
+  content: ""; position: absolute; left: 8px; right: 8px; top: -2px; height: 16px; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 8' preserveAspectRatio='none' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffd60a' d='M0 0h80v2H0zM5 2h3v3H5zM6 5h1v1H6zM14 2h2v1h-2zM23 2h4v4h-4zM24 6h2v1h-2zM37 2h2v2h-2zM46 2h3v2h-3zM47 4h1v2h-1zM58 2h2v1h-2zM66 2h4v3h-4zM67 5h2v2h-2zM75 2h2v1h-2z'/%3E%3Cpath fill='%23cf9a06' d='M0 0h80v1H0z'/%3E%3C/svg%3E");
+  background-size: 100% 100%; image-rendering: pixelated;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5));
+}
+.daily-card .kicker { color: var(--soft); }
+.daily-card h2 { font-size: 20px; text-shadow: 0 2px 0 rgba(0, 0, 0, 0.5); }
+
+/* ---------- Hive Hunt: a little hive badge ---------- */
+.hunt-card { position: relative; background: linear-gradient(135deg, rgba(255, 214, 10, 0.06), transparent 45%), #0d0d0d; }
+.hunt-card::after {
+  content: ""; position: absolute; right: 14px; top: 12px; width: 34px; height: 38px; opacity: 0.9; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 17 19' shape-rendering='crispEdges'%3E%3Cpath fill='%23b45309' d='M5 0h7v1H5zM3 1h11v2H3zM2 3h13v3H2zM1 6h15v4H1zM1 10h15v4H1zM2 14h13v3H2zM4 17h9v2H4z'/%3E%3Cpath fill='%23ffd60a' d='M4 2h9v1H4zM3 6h11v1H3zM2 10h13v1H2zM3 14h11v1H3z'/%3E%3Cpath fill='%23cf9a06' d='M5 3h7v1H5zM3 7h11v1H3zM2 11h13v1H2zM3 15h11v1H3z'/%3E%3Cpath fill='%23221400' d='M7 16h3v3H7z'/%3E%3C/svg%3E") center / contain no-repeat;
+  image-rendering: pixelated; filter: drop-shadow(0 0 8px rgba(255, 176, 0, 0.35));
+}
+.hunt-card .kicker, .hunt-card .hunt-prompt { padding-right: 46px; }
+
+/* ---------- footer: a row of cells ---------- */
+.footer { position: relative; padding-top: 22px; }
+.footer::before {
+  content: ""; position: absolute; left: 50%; top: 4px; width: 66px; height: 10px; transform: translateX(-50%); opacity: 0.55;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 33 5' shape-rendering='crispEdges'%3E%3Cg fill='%23cf9a06'%3E%3Cpath d='M1 0h3v1H1zM0 1h5v3H0zM1 4h3v1H1z'/%3E%3Cpath d='M15 0h3v1h-3zM14 1h5v3h-5zM15 4h3v1h-3z'/%3E%3Cpath d='M29 0h3v1h-3zM28 1h5v3h-5zM29 4h3v1h-3z'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+  image-rendering: pixelated;
+}
+
+/* ---------- reveals and results pick up the same warmth ---------- */
+.results-hero { position: relative; }
+.results-hero::before {
+  content: ""; position: absolute; inset: -10px -16px auto; height: 220px; pointer-events: none; z-index: -1;
+  background: radial-gradient(closest-side, rgba(255, 190, 0, 0.16), transparent);
+}
+.standings, .rows { background: linear-gradient(to bottom, rgba(255, 214, 10, 0.04), transparent 120px), #0d0d0d; }
+
+@media (prefers-reduced-motion: reduce) { .daily-card::before { filter: none; } }
