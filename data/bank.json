@@ -33393,7 +33393,8 @@
    "note": "2023–2025: reefs in at least 83 countries. The previous record was 68%.",
    "finale": true,
    "source": "NOAA Coral Reef Watch: ~84.4% of the world's coral reef area experienced bleaching-level heat stress (Jan 2023–Sept 2025)",
-   "sourceUrl": "https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025"
+   "sourceUrl": "https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025",
+   "retired": true
   },
   {
    "id": 480,
@@ -35099,7 +35100,441 @@
     "Chomolungma"
    ],
    "source": "Peak elevations (Britannica / Wikipedia): K2 8,611 m, then the other eight-thousanders, then Aconcagua 6,961 m, Chimborazo 6,263 m, Denali 6,190 m, Kilimanjaro 5,895 m, Elbrus 5,642 m ... Mont Blanc 4,806 m, Matterhorn 4,478 m, Fuji 3,776 m ... Ben Nevis 1,345 m, Vesuvius 1,281 m, Snowdon 1,085 m",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth",
+   "retired": true
+  },
+  {
+   "id": 518,
+   "kind": "text",
+   "category": "Nature",
+   "text": "Not counting Everest, name the #1 tallest mountain in the world.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "hint": "Everest doesn't count — name the next one down.",
+   "top1": "K2",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "K2",
+      "Mount Godwin-Austen",
+      "Chhogori"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Kangchenjunga",
+      "Kanchenjunga"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Lhotse"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Makalu"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Cho Oyu"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Dhaulagiri"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Manaslu"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Nanga Parbat"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Annapurna"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Gasherbrum I",
+      "Hidden Peak"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Broad Peak"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Gasherbrum II"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Shishapangma",
+      "Xixabangma"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Aconcagua"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Ama Dablam"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Mount Kailash",
+      "Kailash"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "Chimborazo"
+     ]
+    },
+    {
+     "rank": 18,
+     "texts": [
+      "Denali",
+      "Mount McKinley",
+      "McKinley"
+     ]
+    },
+    {
+     "rank": 19,
+     "texts": [
+      "Mount Logan",
+      "Logan"
+     ]
+    },
+    {
+     "rank": 20,
+     "texts": [
+      "Kilimanjaro",
+      "Mount Kilimanjaro",
+      "Kili"
+     ]
+    },
+    {
+     "rank": 21,
+     "texts": [
+      "Mount Elbrus",
+      "Elbrus"
+     ]
+    },
+    {
+     "rank": 22,
+     "texts": [
+      "Popocatépetl",
+      "Popocatepetl",
+      "Popo"
+     ]
+    },
+    {
+     "rank": 23,
+     "texts": [
+      "Mount Kenya"
+     ]
+    },
+    {
+     "rank": 24,
+     "texts": [
+      "Mount Ararat",
+      "Ararat"
+     ]
+    },
+    {
+     "rank": 25,
+     "texts": [
+      "Mount Vinson",
+      "Vinson",
+      "Vinson Massif"
+     ]
+    },
+    {
+     "rank": 26,
+     "texts": [
+      "Mont Blanc",
+      "Monte Bianco"
+     ]
+    },
+    {
+     "rank": 27,
+     "texts": [
+      "Matterhorn",
+      "Cervino"
+     ]
+    },
+    {
+     "rank": 28,
+     "texts": [
+      "Mount Whitney",
+      "Whitney"
+     ]
+    },
+    {
+     "rank": 29,
+     "texts": [
+      "Mount Rainier",
+      "Rainier",
+      "Tahoma"
+     ]
+    },
+    {
+     "rank": 30,
+     "texts": [
+      "Mount Shasta",
+      "Shasta"
+     ]
+    },
+    {
+     "rank": 31,
+     "texts": [
+      "Pikes Peak"
+     ]
+    },
+    {
+     "rank": 32,
+     "texts": [
+      "Mauna Kea"
+     ]
+    },
+    {
+     "rank": 33,
+     "texts": [
+      "Mauna Loa"
+     ]
+    },
+    {
+     "rank": 34,
+     "texts": [
+      "Jungfrau"
+     ]
+    },
+    {
+     "rank": 35,
+     "texts": [
+      "Mount Kinabalu",
+      "Kinabalu"
+     ]
+    },
+    {
+     "rank": 36,
+     "texts": [
+      "Eiger"
+     ]
+    },
+    {
+     "rank": 37,
+     "texts": [
+      "Mount Erebus",
+      "Erebus"
+     ]
+    },
+    {
+     "rank": 38,
+     "texts": [
+      "Mount Fuji",
+      "Fuji",
+      "Fujisan",
+      "Fuji-san"
+     ]
+    },
+    {
+     "rank": 39,
+     "texts": [
+      "Aoraki",
+      "Mount Cook",
+      "Aoraki / Mount Cook"
+     ]
+    },
+    {
+     "rank": 40,
+     "texts": [
+      "Mount Teide",
+      "Teide",
+      "El Teide"
+     ]
+    },
+    {
+     "rank": 41,
+     "texts": [
+      "Mount Hood"
+     ]
+    },
+    {
+     "rank": 42,
+     "texts": [
+      "Mount Etna",
+      "Etna"
+     ]
+    },
+    {
+     "rank": 43,
+     "texts": [
+      "Zugspitze"
+     ]
+    },
+    {
+     "rank": 44,
+     "texts": [
+      "Mount Olympus",
+      "Olympus"
+     ]
+    },
+    {
+     "rank": 45,
+     "texts": [
+      "Mount St. Helens",
+      "St Helens",
+      "Mount Saint Helens"
+     ]
+    },
+    {
+     "rank": 46,
+     "texts": [
+      "Mount Sinai",
+      "Sinai"
+     ]
+    },
+    {
+     "rank": 47,
+     "texts": [
+      "Mount Kosciuszko",
+      "Kosciuszko",
+      "Kosciusko"
+     ]
+    },
+    {
+     "rank": 48,
+     "texts": [
+      "Mount Pilatus",
+      "Pilatus"
+     ]
+    },
+    {
+     "rank": 49,
+     "texts": [
+      "Mount Washington"
+     ]
+    },
+    {
+     "rank": 50,
+     "texts": [
+      "Mont Ventoux",
+      "Ventoux"
+     ]
+    },
+    {
+     "rank": 51,
+     "texts": [
+      "Mount Rushmore",
+      "Rushmore"
+     ]
+    },
+    {
+     "rank": 52,
+     "texts": [
+      "Ben Nevis"
+     ]
+    },
+    {
+     "rank": 53,
+     "texts": [
+      "Mount Vesuvius",
+      "Vesuvius"
+     ]
+    },
+    {
+     "rank": 54,
+     "texts": [
+      "Table Mountain"
+     ]
+    },
+    {
+     "rank": 55,
+     "texts": [
+      "Snowdon",
+      "Yr Wyddfa"
+     ]
+    },
+    {
+     "rank": 56,
+     "texts": [
+      "Uluru",
+      "Ayers Rock"
+     ]
+    },
+    {
+     "rank": 57,
+     "texts": [
+      "Stone Mountain"
+     ]
+    },
+    {
+     "rank": 58,
+     "texts": [
+      "Sugarloaf Mountain",
+      "Sugarloaf",
+      "Pão de Açúcar"
+     ]
+    },
+    {
+     "rank": 59,
+     "texts": [
+      "Arthur's Seat"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Mount Everest",
+    "Everest",
+    "Sagarmatha",
+    "Chomolungma"
+   ],
+   "source": "Peak elevations (Britannica / Wikipedia), K2 8,611 m down to Arthur's Seat 251 m: K2 8,611 m, Kangchenjunga 8,586 m, Lhotse 8,516 m, Makalu 8,485 m, Cho Oyu 8,188 m, Dhaulagiri 8,167 m, Manaslu 8,163 m, Nanga Parbat 8,126 m, Annapurna 8,091 m, Gasherbrum I 8,080 m, Broad Peak 8,051 m, Gasherbrum II 8,035 m, Shishapangma 8,027 m, Aconcagua 6,961 m, Ama Dablam 6,812 m, Mount Kailash 6,638 m, Chimborazo 6,263 m, Denali 6,190 m, Mount Logan 5,959 m, Kilimanjaro 5,895 m, Mount Elbrus 5,642 m, Popocatépetl 5,426 m, Mount Kenya 5,199 m, Mount Ararat 5,137 m, Mount Vinson 4,892 m, Mont Blanc 4,806 m, Matterhorn 4,478 m, Mount Whitney 4,421 m, Mount Rainier 4,392 m, Mount Shasta 4,322 m, Pikes Peak 4,302 m, Mauna Kea 4,207 m, Mauna Loa 4,169 m, Jungfrau 4,158 m, Mount Kinabalu 4,095 m, Eiger 3,967 m, Mount Erebus 3,794 m, Mount Fuji 3,776 m, Aoraki 3,724 m, Mount Teide 3,715 m, Mount Hood 3,429 m, Mount Etna 3,357 m, Zugspitze 2,962 m, Mount Olympus 2,918 m, Mount St. Helens 2,549 m, Mount Sinai 2,285 m, Mount Kosciuszko 2,228 m, Mount Pilatus 2,128 m, Mount Washington 1,917 m, Mont Ventoux 1,909 m, Mount Rushmore 1,745 m, Ben Nevis 1,345 m, Mount Vesuvius 1,281 m, Table Mountain 1,086 m, Snowdon 1,085 m, Uluru 863 m, Stone Mountain 514 m, Sugarloaf Mountain 396 m, Arthur's Seat 251 m",
    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth"
+  },
+  {
+   "id": 519,
+   "kind": "guess",
+   "category": "Travel · Finale",
+   "text": "What % of the world's people live in countries that drive on the left?",
+   "answer": 34,
+   "note": "About a third — mostly thanks to India, Pakistan, Bangladesh, Indonesia, Japan and the UK.",
+   "finale": true,
+   "source": "Left- and right-hand traffic (Wikipedia): 33.9% of the world's people live in countries that drive on the left",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
   }
  ]
 }
