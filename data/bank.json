@@ -33544,7 +33544,8 @@
     "Aconcagua"
    ],
    "source": "The 14 eight-thousanders by height (Britannica)",
-   "sourceUrl": "https://www.britannica.com/place/Mount-Everest"
+   "sourceUrl": "https://www.britannica.com/place/Mount-Everest",
+   "retired": true
   },
   {
    "id": 487,
@@ -34824,6 +34825,281 @@
    "source": "FIFA World Cup winners 1930–2022: Brazil 5, Germany 4, Italy 4, Argentina 3, France 2, Uruguay 2, England 1, Spain 1",
    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals",
    "id": 516
+  },
+  {
+   "id": 517,
+   "kind": "text",
+   "category": "Nature",
+   "text": "Name the #1 tallest mountain in the world after Everest.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "hint": "Everest doesn't count — name the next one down.",
+   "top1": "K2",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "K2",
+      "Mount Godwin-Austen",
+      "Chhogori"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Kangchenjunga",
+      "Kanchenjunga"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Lhotse"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Makalu"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Cho Oyu"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Dhaulagiri"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Manaslu"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Nanga Parbat"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Annapurna"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Gasherbrum I",
+      "Hidden Peak"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Broad Peak"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Gasherbrum II"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Shishapangma",
+      "Xixabangma"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Aconcagua"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Chimborazo"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Denali",
+      "Mount McKinley",
+      "McKinley"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "Kilimanjaro",
+      "Mount Kilimanjaro",
+      "Kili"
+     ]
+    },
+    {
+     "rank": 18,
+     "texts": [
+      "Mount Elbrus",
+      "Elbrus"
+     ]
+    },
+    {
+     "rank": 19,
+     "texts": [
+      "Mount Kenya"
+     ]
+    },
+    {
+     "rank": 20,
+     "texts": [
+      "Mount Ararat",
+      "Ararat"
+     ]
+    },
+    {
+     "rank": 21,
+     "texts": [
+      "Mount Vinson",
+      "Vinson",
+      "Vinson Massif"
+     ]
+    },
+    {
+     "rank": 22,
+     "texts": [
+      "Mont Blanc",
+      "Monte Bianco"
+     ]
+    },
+    {
+     "rank": 23,
+     "texts": [
+      "Matterhorn",
+      "Cervino"
+     ]
+    },
+    {
+     "rank": 24,
+     "texts": [
+      "Mount Whitney",
+      "Whitney"
+     ]
+    },
+    {
+     "rank": 25,
+     "texts": [
+      "Mount Rainier",
+      "Rainier",
+      "Tahoma"
+     ]
+    },
+    {
+     "rank": 26,
+     "texts": [
+      "Pikes Peak"
+     ]
+    },
+    {
+     "rank": 27,
+     "texts": [
+      "Mount Fuji",
+      "Fuji",
+      "Fujisan",
+      "Fuji-san"
+     ]
+    },
+    {
+     "rank": 28,
+     "texts": [
+      "Aoraki",
+      "Mount Cook",
+      "Aoraki / Mount Cook"
+     ]
+    },
+    {
+     "rank": 29,
+     "texts": [
+      "Mount Etna",
+      "Etna"
+     ]
+    },
+    {
+     "rank": 30,
+     "texts": [
+      "Mount Olympus",
+      "Olympus"
+     ]
+    },
+    {
+     "rank": 31,
+     "texts": [
+      "Mount St. Helens",
+      "St Helens",
+      "Mount Saint Helens"
+     ]
+    },
+    {
+     "rank": 32,
+     "texts": [
+      "Mount Sinai",
+      "Sinai"
+     ]
+    },
+    {
+     "rank": 33,
+     "texts": [
+      "Mount Kosciuszko",
+      "Kosciuszko",
+      "Kosciusko"
+     ]
+    },
+    {
+     "rank": 34,
+     "texts": [
+      "Mount Washington"
+     ]
+    },
+    {
+     "rank": 35,
+     "texts": [
+      "Ben Nevis"
+     ]
+    },
+    {
+     "rank": 36,
+     "texts": [
+      "Mount Vesuvius",
+      "Vesuvius"
+     ]
+    },
+    {
+     "rank": 37,
+     "texts": [
+      "Snowdon",
+      "Yr Wyddfa"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Mount Everest",
+    "Everest",
+    "Sagarmatha",
+    "Chomolungma"
+   ],
+   "source": "Peak elevations (Britannica / Wikipedia): K2 8,611 m, then the other eight-thousanders, then Aconcagua 6,961 m, Chimborazo 6,263 m, Denali 6,190 m, Kilimanjaro 5,895 m, Elbrus 5,642 m ... Mont Blanc 4,806 m, Matterhorn 4,478 m, Fuji 3,776 m ... Ben Nevis 1,345 m, Vesuvius 1,281 m, Snowdon 1,085 m",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_highest_mountains_on_Earth"
   }
  ]
 }
