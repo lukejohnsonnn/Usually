@@ -92,3 +92,8 @@ body {
   content: ""; position: absolute; left: 4px; right: 0; top: 10px; bottom: 0; pointer-events: none;
   background: radial-gradient(closest-side, rgba(150, 150, 170, 0.10), transparent);
 }
+
+/* ---------- footer: more from the creator ---------- */
+.footer { flex-wrap: wrap; row-gap: 0; }
+.more-from { flex-basis: 100%; margin: 0; display: flex; justify-content: center; align-items: center; gap: 6px; color: var(--muted, #8a8a8a); font-size: 12px; }
+.more-from .linkbtn { font-size: 12px; margin: 0; }

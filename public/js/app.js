@@ -108,7 +108,11 @@ function footer() {
   return h("footer", { class: "footer" },
     h("button", { class: "linkbtn", onclick: showHowTo }, "How to play"),
     h("button", { class: "linkbtn", onclick: showYesterday }, "Yesterday's answers"),
-    h("a", { class: "linkbtn", href: "/privacy" }, "Privacy"));
+    h("a", { class: "linkbtn", href: "/privacy" }, "Privacy"),
+    h("p", { class: "more-from" }, "More from the creator: ",
+      h("a", { class: "linkbtn", href: "https://sketchreels.com", target: "_blank", rel: "noopener" }, "SketchReels"),
+      h("span", { "aria-hidden": "true" }, "·"),
+      h("a", { class: "linkbtn", href: "https://zoodlenaut.com", target: "_blank", rel: "noopener" }, "Zoodlenaut")));
 }
 
 function mount(screen) {
