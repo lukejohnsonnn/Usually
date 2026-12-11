@@ -6,7 +6,7 @@
   <title>Honeydle - Sweet Daily Trivia</title>
   <meta name="description" content="How well do you know the world? Seven real numbers a day, the same for everyone. Guess close, fill your honey jar, and find the hidden ruby bee. Free, no account.">
   <link rel="canonical" href="https://honeydle.com/">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#080603">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="manifest" href="/manifest.webmanifest">
@@ -61,12 +61,15 @@
   </script>
 
   <link rel="preload" href="/fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/frames.css">
+  <link rel="stylesheet" href="/css/art.css">
   <link rel="stylesheet" href="/css/app.css">
-  <link rel="stylesheet" href="/css/polish.css">
   <script type="module" src="/js/app.js"></script>
 </head>
 <body>
+  <!-- the hive behind everything: the game lights a few cells and sets pollen drifting -->
+  <div class="hive-bg" id="hive-bg" aria-hidden="true"></div>
   <div id="app">
     <!-- Shown for a moment while the game loads, and read by search engines.
          The game replaces all of this as soon as it starts. -->

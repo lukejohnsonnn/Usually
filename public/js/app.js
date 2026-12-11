@@ -26,6 +26,57 @@ function toast(msg) {
   setTimeout(() => t.remove(), 2500);
 }
 
+/** Count a number up from 0, for scores that should feel earned. */
+function countUp(el, to, { ms = 700, prefix = "" } = {}) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !to) { el.textContent = prefix + to; return; }
+  const t0 = performance.now();
+  const step = (t) => {
+    const k = Math.min(1, (t - t0) / ms);
+    el.textContent = prefix + Math.round(to * (1 - Math.pow(1 - k, 3)));
+    if (k < 1 && el.isConnected) requestAnimationFrame(step); else el.textContent = prefix + to;
+  };
+  el.textContent = prefix + "0";
+  requestAnimationFrame(step);
+}
+
+/** A great round throws honey: pixel drops flung out from the bee. */
+function honeySplash(host, color, n = 16) {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for (let i = 0; i < n; i++) {
+    const a = (i / n) * Math.PI * 2 + Math.random() * 0.5;
+    const r = 56 + Math.random() * 54;
+    const drop = h("span", { class: "splash-drop", style: `--x:${Math.round(Math.cos(a) * r)}px;--y:${Math.round(Math.sin(a) * r - 18)}px;--d:${700 + Math.round(Math.random() * 500)}ms;--c:${i % 3 ? color : "#fff3a3"}` });
+    host.append(drop);
+    setTimeout(() => drop.remove(), 1300);
+  }
+}
+
+/** The hive wall behind the game: a few cells glow, pollen drifts up. Laid out once per size. */
+function lightTheHive() {
+  const bg = document.getElementById("hive-bg");
+  if (!bg) return;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const paint = () => {
+    const W = innerWidth, H = innerHeight;
+    const cells = Math.round(Math.min(18, Math.max(7, (W * H) / 70000)));
+    const kids = [];
+    for (let i = 0; i < cells; i++) {
+      // the wall is a 56 × 100 tile holding two cells: one at (0, 0), one at (-28, 50)
+      const odd = Math.random() < 0.5;
+      const x = Math.floor(rnd(0, W / 56 + 1)) * 56 - (odd ? 28 : 0);
+      const y = Math.floor(rnd(0, H / 100)) * 100 + (odd ? 50 : 0);
+      kids.push(h("i", { class: "lit", style: `left:${x}px;top:${y}px;--d:${rnd(7, 13).toFixed(1)}s;--w:${(-rnd(0, 12)).toFixed(1)}s;--o:${rnd(0.14, 0.4 - (y / H) * 0.2).toFixed(2)}` }));
+    }
+    for (let i = 0; i < Math.round(Math.min(14, W / 90)); i++) {
+      kids.push(h("i", { class: "mote", style: `left:${rnd(2, 98).toFixed(1)}%;--x:${Math.round(rnd(-60, 60))}px;--d:${rnd(14, 26).toFixed(1)}s;--w:${(-rnd(0, 26)).toFixed(1)}s;--o:${rnd(0.25, 0.6).toFixed(2)}` }));
+    }
+    bg.replaceChildren(...kids);
+  };
+  paint();
+  let t; let lastW = innerWidth;
+  addEventListener("resize", () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(t); t = setTimeout(paint, 250); });
+}
+
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode: fine */ } },
@@ -80,7 +131,7 @@ const PIP = {
   now: pipSvg("#1a1a1a", "#ffd60a"),
   hot: pipSvg("#ffd60a", "#d9a300"),
   warm: pipSvg("#f3d27a", "#b8952f"),
-  cold: pipSvg("#5a5a5a", "#3e3e3e"),
+  cold: pipSvg("#6e5f38", "#463a1c"),
 };
 const pipFor = (r) => (r.points >= 135 ? PIP.hot : r.points >= 95 ? PIP.warm : PIP.cold);
 const swatch = (color, ring) => h("img", { class: "sw", alt: "", src: pipSvg(color, ring || color) });
@@ -101,6 +152,7 @@ function masthead({ compact = false, date, streak } = {}) {
   return h("header", { class: "masthead" },
     wordmark(),
     h("p", { class: "tagline" }, "How well do you know the world?"),
+    h("p", { class: "lede" }, "Seven real numbers a day, the same for everyone. Guess close, fill your honey jar, and find the hidden ruby bee."),
     date && h("p", { class: "dateline" }, fullDate(date), streak > 0 && h("span", { class: "chip" }, `🔥 ${streak}-day streak`)));
 }
 
@@ -156,30 +208,32 @@ function renderHome() {
     h("div", { class: "bee-fly mystery-fly" },
       h("img", { class: "mystery-bee", src: "/img/bee-ruby-shadow-96.png", srcset: "/img/bee-ruby-shadow-96.png 2x, /img/bee-ruby-shadow-144.png 3x", alt: "", width: 48, height: 48, draggable: "false" })),
     h("img", { class: "mystery-q", src: QMARK, alt: "" }));
-  const crewRow = h("div", { class: "crew-row" }, parade, mystery);
+  const crewRow = h("div", { class: "crew" }, h("div", { class: "crew-row" }, parade, mystery));
 
   let action;
   if (daily?.completed) {
     action = [
       h("p", { class: "done" }, "Done for today — ", h("b", {}, String(daily.score)), " points of honey"),
       countdown(),
-      h("button", { class: "btn primary", onclick: () => renderResults(daily) }, "See my results"),
+      h("button", { class: "btn primary cta", onclick: () => renderResults(daily) }, "See my results"),
     ];
   } else {
-    action = h("button", { class: "btn primary", onclick: () => startPlay("daily") }, daily ? "Resume today's Daily" : "Play today's Daily");
+    action = h("button", { class: "btn primary cta", onclick: () => startPlay("daily") }, daily ? "Resume today's Daily" : "Play today's Daily");
   }
 
   mount(h("main", { class: "screen home" },
-    masthead({ date: state.date, streak: stats?.streak }),
-    h("section", { class: "stats", "aria-label": "Your stats" },
-      statCard(stats?.streak ?? 0, "Streak"), statCard(stats?.games ?? 0, "Games"), statCard(stats?.best, "Best"), statCard(stats?.avg, "Avg")),
-    crewRow,
-    h("section", { class: "card daily-card" },
-      h("p", { class: "kicker" }, state.date ? `Daily #${dayNumber(state.date)} · 7 rounds` : "Today's Daily · 7 rounds"),
-      h("h2", {}, "Seven prompts, the same for everyone. One run a day."),
-      action,
-      h("button", { class: "btn ghost past-btn", onclick: renderArchive }, "Past games")),
-    state.hunt && huntCard(state.hunt),
+    h("div", { class: "home-hero" },
+      masthead({ date: state.date, streak: stats?.streak }),
+      crewRow),
+    h("div", { class: "home-main" },
+      h("section", { class: "card daily-card" },
+        h("p", { class: "kicker" }, state.date ? `Daily #${dayNumber(state.date)} · 7 rounds` : "Today's Daily · 7 rounds"),
+        h("h2", {}, "Seven prompts, the same for everyone. One run a day."),
+        action,
+        h("button", { class: "btn ghost past-btn", onclick: renderArchive }, "Past games")),
+      h("section", { class: "stats", "aria-label": "Your stats" },
+        statCard(stats?.streak ?? 0, "Streak"), statCard(stats?.games ?? 0, "Games"), statCard(stats?.best, "Best"), statCard(stats?.avg, "Avg")),
+      state.hunt && huntCard(state.hunt)),
     footer(),
     h("p", { class: "dedication" }, "Dedicated to HCU")));
 }
@@ -573,8 +627,11 @@ function buildTextRound({ screen, q, timer, jar }) {
   const input = h("input", { class: "field text", type: "text", placeholder: "Your answer", "aria-label": "Your answer", autocomplete: "off", autocapitalize: "sentences", spellcheck: "false", maxlength: 80, enterkeyhint: "go" });
   const tip = q.hint || "Tip: name the most common answer.";
   const hint = h("p", { class: "hint", "aria-live": "polite" }, tip);
-  const form = h("form", { class: "controls text-controls pinnable" }, input, hint, lockButton());
-  screen.append(form);
+  const form = h("form", { class: "controls text-controls" }, input, hint, lockButton());
+  // the ranked list, still hidden: it fills in once you lock an answer
+  const ghost = h("ol", { class: "rank-ghost", "aria-hidden": "true" },
+    [0, 1, 2].map((i) => h("li", { style: `--i:${i}` }, h("span", { class: "rk" }, `#${i + 1}`), h("span", { class: "bar" }))));
+  screen.append(form, ghost);
   setTimeout(() => input.focus({ preventScroll: true }), 50);
   let sending = false;
   let done = false;
@@ -621,6 +678,7 @@ function buildTextRound({ screen, q, timer, jar }) {
       timer.stop({ clear: true });
       state.play = out.play;
       form.remove();
+      ghost.remove();
       showTextReveal(screen, out.result);
       pourIntoJar(jar, out.result);
     } catch (err) {
@@ -639,9 +697,9 @@ function buildTextRound({ screen, q, timer, jar }) {
 function heroFor(result, { center = false, line = null } = {}) {
   // the round that finishes the run may hand over to the ruby bee
   const bee = beeForRound(result.points, { finalScore: state.play.completed ? state.play.score : null });
-  const hero = h("div", { class: `hero ${center ? "center" : ""} ${ENTRANCE[bee]}` });
+  const hero = h("div", { class: `hero t-${bee} ${center ? "center" : ""} ${ENTRANCE[bee]}` });
   const img = h("img", { class: "bee", src: BEE_SRC(bee), alt: `${bee} bee`, width: 112, height: 112 });
-  const beeBox = h("div", { style: "position:relative" }, img);
+  const beeBox = h("div", { class: "bee-box" }, img);
   if (bee === "diamond" || bee === "golden" || bee === "ruby") {
     [[-4, 8], [96, 18], [88, 92]].slice(0, bee === "golden" ? 2 : 3).forEach(([x, y], i) =>
       beeBox.append(h("img", { class: "sparkle", src: SPARKLE, alt: "", style: `left:${x}px;top:${y}px;animation-delay:${i * 0.35}s` })));
@@ -651,10 +709,15 @@ function heroFor(result, { center = false, line = null } = {}) {
       : (result.diff === 1 || result.rank === 2) ? h("span", { class: "chip" }, "One away — so close to Divine.") : null;
   const words = h("div", {},
     h("p", { class: "tier" }, result.tier),
-    h("p", { class: "pts" }, `+${result.points}`, h("small", {}, "points")),
+    // the count-up is for the eyes only; screen readers get the final number once
+    h("p", { class: "pts" }, h("span", { class: "sr-only" }, `+${result.points} points`),
+      h("span", { class: "pts-n", "aria-hidden": "true" }, `+${result.points}`), h("small", { "aria-hidden": "true" }, "points")),
     line,
     chip);
   hero.append(beeBox, words);
+  countUp(words.querySelector(".pts-n"), result.points, { ms: 600, prefix: "+" });
+  const splash = { ruby: "#ff4d6d", diamond: "#8fdcff", golden: "#ffd60a", honey: "#ffb81f" }[bee];
+  if (splash) setTimeout(() => honeySplash(beeBox, splash, bee === "honey" ? 10 : 18), 180);
   return hero;
 }
 
@@ -719,11 +782,13 @@ function renderResults(play) {
     h("div", { class: "total-row" },
       h("div", { class: "jar-big" }),
       h("div", {}, h("p", { class: "total" }, String(play.score)), h("p", { class: "outof" }, "points of honey"))),
+    h("div", { class: "run-pips", role: "img", "aria-label": "Your seven rounds at a glance" },
+      play.results.map((r, i) => h("img", { alt: "", src: pipFor(r), style: `--i:${i}` }))),
     play.mode === "daily" && countdown());
   const rows = h("section", { class: "card rows", "aria-label": "Your rounds" },
     play.results.map((r, i) => {
       const tier = tierByName(r.tier); const bee = tier?.bee || "yucky"; // by tier name, so older plays map too
-      return h("div", { class: "row" },
+      return h("div", { class: "row", style: `--f:${Math.min(1, r.points / 175).toFixed(3)}` },
         h("span", { class: "n" }, i + 1),
         h("div", {}, h("span", { class: "q" }, play.questions[i].text), h("span", { class: "t" }, tier?.name || r.tier)),
         h("img", { class: "row-bee", src: `/img/bee-${bee}-96.png`, alt: `${bee} bee`, width: 36, height: 36 }),
@@ -891,4 +956,5 @@ async function showYesterday() {
 }
 
 // ---------------------------------------------------------------- boot
+lightTheHive();
 goHome();
