@@ -1686,6 +1686,485 @@
     "Caribbean"
    ],
    "source": "NOAA: the five ocean basins."
+  },
+  {
+   "id": 30,
+   "prompt": "Name the five Great Lakes.",
+   "entries": [
+    [
+     "Superior",
+     "Lake Superior"
+    ],
+    [
+     "Michigan",
+     "Lake Michigan"
+    ],
+    [
+     "Huron",
+     "Lake Huron"
+    ],
+    [
+     "Erie",
+     "Lake Erie"
+    ],
+    [
+     "Ontario",
+     "Lake Ontario"
+    ]
+   ],
+   "unlisted": [
+    "Champlain",
+    "Lake Champlain",
+    "Tahoe",
+    "Great Salt Lake"
+   ],
+   "source": "US EPA: the five Great Lakes."
+  },
+  {
+   "id": 31,
+   "prompt": "Name the four Teenage Mutant Ninja Turtles.",
+   "entries": [
+    [
+     "Leonardo",
+     "Leo"
+    ],
+    [
+     "Michelangelo",
+     "Mikey",
+     "Michaelangelo"
+    ],
+    [
+     "Donatello",
+     "Donnie",
+     "Don"
+    ],
+    [
+     "Raphael",
+     "Raph"
+    ]
+   ],
+   "unlisted": [
+    "Splinter",
+    "Shredder",
+    "April"
+   ],
+   "source": "Teenage Mutant Ninja Turtles (Eastman and Laird, 1984)."
+  },
+  {
+   "id": 32,
+   "prompt": "Name the six Infinity Stones from the Marvel movies.",
+   "entries": [
+    [
+     "Space",
+     "Space Stone",
+     "Tesseract"
+    ],
+    [
+     "Mind",
+     "Mind Stone"
+    ],
+    [
+     "Reality",
+     "Reality Stone",
+     "Aether"
+    ],
+    [
+     "Power",
+     "Power Stone"
+    ],
+    [
+     "Time",
+     "Time Stone"
+    ],
+    [
+     "Soul",
+     "Soul Stone"
+    ]
+   ],
+   "unlisted": [
+    "Ego",
+    "Love"
+   ],
+   "source": "Marvel Cinematic Universe, Avengers: Infinity War (2018)."
+  },
+  {
+   "id": 33,
+   "prompt": "Name the five members of the Scooby-Doo gang (Scooby included).",
+   "entries": [
+    [
+     "Scooby-Doo",
+     "Scooby",
+     "Scooby Doo"
+    ],
+    [
+     "Shaggy",
+     "Shaggy Rogers",
+     "Norville"
+    ],
+    [
+     "Fred",
+     "Fred Jones",
+     "Freddie"
+    ],
+    [
+     "Daphne",
+     "Daphne Blake"
+    ],
+    [
+     "Velma",
+     "Velma Dinkley"
+    ]
+   ],
+   "unlisted": [
+    "Scrappy",
+    "Scrappy-Doo"
+   ],
+   "source": "Scooby-Doo, Where Are You! (Hanna-Barbera, 1969)."
+  },
+  {
+   "id": 34,
+   "prompt": "Name the four countries of the United Kingdom.",
+   "entries": [
+    [
+     "England"
+    ],
+    [
+     "Scotland"
+    ],
+    [
+     "Wales"
+    ],
+    [
+     "Northern Ireland"
+    ]
+   ],
+   "unlisted": [
+    "Ireland",
+    "Great Britain",
+    "Britain",
+    "Isle of Man"
+   ],
+   "source": "UK Government: the UK is made up of England, Scotland, Wales and Northern Ireland."
+  },
+  {
+   "id": 35,
+   "prompt": "Name the gifts in \"The Twelve Days of Christmas\".",
+   "entries": [
+    [
+     "A partridge in a pear tree",
+     "Partridge",
+     "Partridge in a pear tree",
+     "Pear tree"
+    ],
+    [
+     "Turtle doves",
+     "Two turtle doves",
+     "Doves",
+     "Turtle dove"
+    ],
+    [
+     "French hens",
+     "Three French hens",
+     "Hens"
+    ],
+    [
+     "Calling birds",
+     "Four calling birds",
+     "Colly birds",
+     "Collie birds"
+    ],
+    [
+     "Golden rings",
+     "Five golden rings",
+     "Gold rings",
+     "Rings"
+    ],
+    [
+     "Geese a-laying",
+     "Six geese a-laying",
+     "Geese",
+     "Geese a laying"
+    ],
+    [
+     "Swans a-swimming",
+     "Seven swans a-swimming",
+     "Swans",
+     "Swans a swimming"
+    ],
+    [
+     "Maids a-milking",
+     "Eight maids a-milking",
+     "Maids",
+     "Maids a milking"
+    ],
+    [
+     "Ladies dancing",
+     "Nine ladies dancing",
+     "Ladies"
+    ],
+    [
+     "Lords a-leaping",
+     "Ten lords a-leaping",
+     "Lords",
+     "Lords a leaping"
+    ],
+    [
+     "Pipers piping",
+     "Eleven pipers piping",
+     "Pipers"
+    ],
+    [
+     "Drummers drumming",
+     "Twelve drummers drumming",
+     "Drummers"
+    ]
+   ],
+   "unlisted": [
+    "Reindeer",
+    "Snowman",
+    "Candy canes"
+   ],
+   "source": "The Twelve Days of Christmas (traditional English carol, modern lyrics)."
+  },
+  {
+   "id": 36,
+   "prompt": "Name Santa's nine reindeer.",
+   "entries": [
+    [
+     "Dasher"
+    ],
+    [
+     "Dancer"
+    ],
+    [
+     "Prancer"
+    ],
+    [
+     "Vixen"
+    ],
+    [
+     "Comet"
+    ],
+    [
+     "Cupid"
+    ],
+    [
+     "Donner",
+     "Donder",
+     "Dunder"
+    ],
+    [
+     "Blitzen",
+     "Blixem",
+     "Blixen"
+    ],
+    [
+     "Rudolph",
+     "Rudolf"
+    ]
+   ],
+   "unlisted": [
+    "Olive",
+    "Sven"
+   ],
+   "source": "A Visit from St. Nicholas (1823) names eight; Rudolph joined in 1939."
+  },
+  {
+   "id": 37,
+   "prompt": "Name the four Beatles.",
+   "entries": [
+    [
+     "John Lennon",
+     "John",
+     "Lennon"
+    ],
+    [
+     "Paul McCartney",
+     "Paul",
+     "McCartney"
+    ],
+    [
+     "George Harrison",
+     "George",
+     "Harrison"
+    ],
+    [
+     "Ringo Starr",
+     "Ringo",
+     "Starr",
+     "Richard Starkey"
+    ]
+   ],
+   "unlisted": [
+    "Pete Best",
+    "Stuart Sutcliffe",
+    "Yoko Ono"
+   ],
+   "source": "The Beatles' classic line-up, 1962-1970."
+  },
+  {
+   "id": 38,
+   "prompt": "Name the four Hogwarts houses.",
+   "entries": [
+    [
+     "Gryffindor"
+    ],
+    [
+     "Slytherin"
+    ],
+    [
+     "Hufflepuff"
+    ],
+    [
+     "Ravenclaw"
+    ]
+   ],
+   "unlisted": [
+    "Durmstrang",
+    "Beauxbatons"
+   ],
+   "source": "J.K. Rowling, Harry Potter and the Philosopher's Stone (1997)."
+  },
+  {
+   "id": 39,
+   "prompt": "Name the four presidents carved on Mount Rushmore.",
+   "entries": [
+    [
+     "George Washington",
+     "Washington"
+    ],
+    [
+     "Thomas Jefferson",
+     "Jefferson"
+    ],
+    [
+     "Theodore Roosevelt",
+     "Teddy Roosevelt",
+     "Roosevelt",
+     "Teddy"
+    ],
+    [
+     "Abraham Lincoln",
+     "Lincoln",
+     "Abe Lincoln"
+    ]
+   ],
+   "unlisted": [
+    "Franklin Roosevelt",
+    "FDR",
+    "John F. Kennedy",
+    "JFK"
+   ],
+   "source": "National Park Service: Mount Rushmore National Memorial."
+  },
+  {
+   "id": 40,
+   "prompt": "Name the five colours of the Olympic rings.",
+   "entries": [
+    [
+     "Blue"
+    ],
+    [
+     "Yellow"
+    ],
+    [
+     "Black"
+    ],
+    [
+     "Green"
+    ],
+    [
+     "Red"
+    ]
+   ],
+   "unlisted": [
+    "White",
+    "Orange",
+    "Purple"
+   ],
+   "source": "International Olympic Committee: the Olympic rings."
+  },
+  {
+   "id": 41,
+   "prompt": "Name the seven countries of the G7.",
+   "entries": [
+    [
+     "United States",
+     "USA",
+     "US",
+     "America",
+     "United States of America"
+    ],
+    [
+     "United Kingdom",
+     "UK",
+     "Britain",
+     "Great Britain"
+    ],
+    [
+     "France"
+    ],
+    [
+     "Germany"
+    ],
+    [
+     "Italy"
+    ],
+    [
+     "Japan"
+    ],
+    [
+     "Canada"
+    ]
+   ],
+   "unlisted": [
+    "Russia",
+    "China",
+    "India",
+    "European Union",
+    "EU"
+   ],
+   "source": "G7: Canada, France, Germany, Italy, Japan, the UK and the US (the EU also attends)."
+  },
+  {
+   "id": 42,
+   "prompt": "Name the eight Ivy League universities.",
+   "entries": [
+    [
+     "Harvard"
+    ],
+    [
+     "Yale"
+    ],
+    [
+     "Princeton"
+    ],
+    [
+     "Columbia"
+    ],
+    [
+     "Brown"
+    ],
+    [
+     "Dartmouth"
+    ],
+    [
+     "Cornell"
+    ],
+    [
+     "Penn",
+     "University of Pennsylvania",
+     "UPenn"
+    ]
+   ],
+   "unlisted": [
+    "Stanford",
+    "MIT",
+    "Duke",
+    "Penn State",
+    "Georgetown"
+   ],
+   "source": "The Ivy League: the eight member universities."
   }
  ],
  "seconds": {
