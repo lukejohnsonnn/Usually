@@ -35535,6 +35535,3892 @@
    "finale": true,
    "source": "Left- and right-hand traffic (Wikipedia): 33.9% of the world's people live in countries that drive on the left",
    "sourceUrl": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic"
+  },
+  {
+   "id": 520,
+   "kind": "guess",
+   "category": "Food",
+   "text": "On average, what % of a banana is water?",
+   "answer": 75,
+   "note": "Bananas feel dry next to a watermelon (92%), but they're still three-quarters water.",
+   "finale": false,
+   "source": "USDA FoodData Central, Bananas, raw: 74.9 g water per 100 g",
+   "sourceUrl": "https://fdc.nal.usda.gov/food-details/173944/nutrients"
+  },
+  {
+   "id": 521,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "What % of the world's bird species are perching birds (sparrows, crows, finches and their relatives)?",
+   "answer": 60,
+   "note": "About 6,600 of 11,000 species — the biggest order of birds by far.",
+   "finale": false,
+   "source": "Birds of the World Checklist (2024) via Guinness World Records: 6,595 of 11,017 bird species are passerines",
+   "sourceUrl": "https://www.guinnessworldrecords.com/world-records/760116-largest-order-of-birds"
+  },
+  {
+   "id": 522,
+   "kind": "text",
+   "category": "Gaming",
+   "text": "Name the #1 best-selling single video game of all time.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Minecraft",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Minecraft"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Grand Theft Auto V",
+      "GTA 5",
+      "GTA V",
+      "GTA",
+      "Grand Theft Auto 5",
+      "Grand Theft Auto"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Tetris"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Red Dead Redemption 2",
+      "RDR2",
+      "Red Dead",
+      "Red Dead 2"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Wii Sports"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Mario Kart 8 Deluxe",
+      "Mario Kart 8",
+      "Mario Kart",
+      "MK8"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "PUBG: Battlegrounds",
+      "PUBG",
+      "PlayerUnknown's Battlegrounds"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Terraria"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "The Elder Scrolls V: Skyrim",
+      "Skyrim"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "The Witcher 3: Wild Hunt",
+      "Witcher 3",
+      "The Witcher"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Super Mario Bros.",
+      "Super Mario Bros",
+      "Super Mario"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Human: Fall Flat",
+      "Human Fall Flat"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Fortnite",
+    "Pokémon Red and Blue",
+    "Call of Duty",
+    "Animal Crossing: New Horizons",
+    "Elden Ring"
+   ],
+   "source": "Wikipedia, List of best-selling video games (late 2026): Minecraft 425M+, GTA V ~235M, Tetris (EA) 100M, Red Dead Redemption 2 85M+…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_best-selling_video_games"
+  },
+  {
+   "id": 523,
+   "kind": "guess",
+   "category": "Tech",
+   "text": "About what % of all emails sent worldwide are spam?",
+   "answer": 45,
+   "note": "Nearly half of all email traffic is junk.",
+   "finale": false,
+   "source": "Kaspersky, Spam and phishing in 2025: spam was 44.99% of all emails",
+   "sourceUrl": "https://securelist.com/spam-and-phishing-report-2025/118785/"
+  },
+  {
+   "id": 524,
+   "kind": "guess",
+   "category": "Health",
+   "text": "About what % of the world's people are nearsighted?",
+   "answer": 34,
+   "note": "Researchers expect it to reach about half the world by 2050.",
+   "finale": false,
+   "source": "Holden et al., Ophthalmology 2016: an estimated 34% of the world was myopic in 2020",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26875007/"
+  },
+  {
+   "id": 525,
+   "kind": "text",
+   "category": "Sports",
+   "text": "Name the #1 most valuable sports team in the world (Forbes).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Dallas Cowboys",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Dallas Cowboys",
+      "Cowboys",
+      "Dallas"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Golden State Warriors",
+      "Warriors",
+      "Golden State"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Los Angeles Rams",
+      "Rams",
+      "LA Rams"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "New York Giants",
+      "Giants",
+      "NY Giants"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Los Angeles Lakers",
+      "Lakers",
+      "LA Lakers"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "New York Knicks",
+      "Knicks"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "New England Patriots",
+      "Patriots",
+      "Pats"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "San Francisco 49ers",
+      "49ers",
+      "Niners"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Philadelphia Eagles",
+      "Eagles"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Chicago Bears",
+      "Bears"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "New York Yankees",
+      "Yankees"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "New York Jets",
+      "Jets"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Real Madrid",
+    "Manchester United",
+    "Barcelona",
+    "Boston Celtics",
+    "Los Angeles Dodgers"
+   ],
+   "source": "Forbes, World's most valuable sports teams (Dec 2025): Cowboys $13.0B, Warriors $11.0B, Rams $10.5B, Giants $10.1B, Lakers $10.0B…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Forbes_list_of_the_most_valuable_sports_teams"
+  },
+  {
+   "id": 526,
+   "kind": "guess",
+   "category": "Business · Finale",
+   "text": "What % of Meta's 2025 revenue came from ads?",
+   "answer": 98,
+   "note": "About $196 billion of $201 billion — Facebook, Instagram and WhatsApp are almost entirely an ad business.",
+   "finale": true,
+   "source": "Meta, Q4 and full-year 2025 results: advertising $196.18B of $200.97B total revenue",
+   "sourceUrl": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx"
+  },
+  {
+   "id": 527,
+   "kind": "guess",
+   "category": "Food",
+   "text": "About what % of a regular Coca-Cola is sugar?",
+   "answer": 11,
+   "note": "A 12 oz can has 39 grams — close to 10 teaspoons.",
+   "finale": false,
+   "source": "Coca-Cola US: 39 g sugar per 12 fl oz (355 ml) can, about 11 g per 100 ml",
+   "sourceUrl": "https://www.coca-cola.com/us/en/about-us/faq/how-much-sugar-is-in-coca-cola"
+  },
+  {
+   "id": 528,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "In the 2024-25 NBA season, what % of free throws went in?",
+   "answer": 78,
+   "note": "League-wide .780 — one of the best free-throw seasons ever.",
+   "finale": false,
+   "source": "Basketball-Reference, 2024-25 NBA season summary: FT% .780",
+   "sourceUrl": "https://www.basketball-reference.com/leagues/NBA_2025.html"
+  },
+  {
+   "id": 529,
+   "kind": "text",
+   "category": "Cars",
+   "text": "Name the #1 most popular car color in the world.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "White",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "White"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Black"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Gray",
+      "Grey"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Silver"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Blue"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Red"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Brown",
+      "Beige",
+      "Brown/Beige"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Green"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Yellow",
+      "Gold",
+      "Yellow/Gold"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Pink",
+    "Purple",
+    "Orange",
+    "Turquoise",
+    "Champagne"
+   ],
+   "source": "Axalta Global Automotive Color Popularity Report (Dec 2025): white 29%, black 23%, gray 22%, silver 7%, blue 6%…",
+   "sourceUrl": "https://www.axalta.com/au/en_GB/newsroom/news-releases/axalta-releases-73rd-global-automotive-colour-popularity-report-.html"
+  },
+  {
+   "id": 530,
+   "kind": "guess",
+   "category": "Space",
+   "text": "About what % of the stars in our galaxy are red dwarfs?",
+   "answer": 75,
+   "note": "Not one red dwarf is bright enough to see with the naked eye.",
+   "finale": false,
+   "source": "NASA: red dwarfs make up about three-quarters of all stars in the Milky Way",
+   "sourceUrl": "https://science.nasa.gov/universe/exoplanets/small-stars-are-a-big-deal"
+  },
+  {
+   "id": 531,
+   "kind": "guess",
+   "category": "Food",
+   "text": "According to the CDC, what % of US adults eat fast food on any given day?",
+   "answer": 37,
+   "note": "Adults in their 20s and 30s are the biggest eaters — about 45% on a given day.",
+   "finale": false,
+   "source": "CDC NCHS Data Brief 322: 36.6% of US adults ate fast food on a given day (2013-2016)",
+   "sourceUrl": "https://www.cdc.gov/nchs/products/databriefs/db322.htm"
+  },
+  {
+   "id": 532,
+   "kind": "text",
+   "category": "Movies",
+   "text": "Name the #1 most-watched Netflix movie ever.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "KPop Demon Hunters",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "KPop Demon Hunters",
+      "K-Pop Demon Hunters",
+      "KPDH",
+      "Kpop Demon Hunter"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Red Notice"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Carry-On",
+      "Carry On"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Don't Look Up",
+      "Dont Look Up"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "The Adam Project",
+      "Adam Project"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Bird Box"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Back in Action"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Swapped"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Leave the World Behind"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "War Machine"
+     ]
+    }
+   ],
+   "unlisted": [
+    "The Irishman",
+    "Extraction",
+    "The Gray Man",
+    "Glass Onion",
+    "Damsel"
+   ],
+   "source": "Netflix Tudum, Most Popular films (views in first 91 days): KPop Demon Hunters 325.1M, Red Notice 230.9M, Carry-On 172.1M, Don't Look Up 171.4M…",
+   "sourceUrl": "https://www.netflix.com/tudum/top10/most-popular"
+  },
+  {
+   "id": 533,
+   "kind": "guess",
+   "category": "Animals · Finale",
+   "text": "What % of the world's bee species live alone instead of in a hive?",
+   "answer": 90,
+   "note": "Most nest in the ground or in hollow stems — and many rarely sting.",
+   "finale": true,
+   "source": "Xerces Society / NDSU Extension: more than 90% of the world's ~20,000 bee species are solitary",
+   "sourceUrl": "https://xerces.org/endangered-species/wild-bees"
+  },
+  {
+   "id": 534,
+   "kind": "guess",
+   "category": "Geography",
+   "text": "What % of the world's largest earthquakes happen along the Pacific \"Ring of Fire\"?",
+   "answer": 81,
+   "note": "The ring traces the edges of the Pacific plate, around 40,000 km of trenches and volcanoes.",
+   "finale": false,
+   "source": "USGS, Where do earthquakes occur?: about 81% of the world's largest earthquakes occur along the circum-Pacific belt",
+   "sourceUrl": "https://www.usgs.gov/faqs/where-do-earthquakes-occur"
+  },
+  {
+   "id": 535,
+   "kind": "guess",
+   "category": "Clothes",
+   "text": "What % of Nike Brand's sales come from shoes?",
+   "answer": 66,
+   "note": "Footwear is about two-thirds; clothing and equipment make up the rest.",
+   "finale": false,
+   "source": "Nike FY2025 Form 10-K: Nike Brand footwear revenue about 66% of Nike Brand revenue",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/320187/000032018725000047/nke-20250531.htm"
+  },
+  {
+   "id": 536,
+   "kind": "text",
+   "category": "Food",
+   "text": "Name the #1 fast-food chain with the most US locations.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Subway",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Subway"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Starbucks"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "McDonald's",
+      "McDonalds",
+      "Mickey D's",
+      "McD's"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Dunkin'",
+      "Dunkin",
+      "Dunkin Donuts"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Taco Bell"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Domino's",
+      "Dominos",
+      "Domino's Pizza"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Burger King",
+      "BK"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Pizza Hut"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Wendy's",
+      "Wendys"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Little Caesars",
+      "Little Caesar's"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Dairy Queen",
+      "DQ"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Chipotle"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "KFC",
+      "Kentucky Fried Chicken"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Sonic",
+      "Sonic Drive-In"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Papa Johns",
+      "Papa John's"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Chick-fil-A",
+      "Chick fil A",
+      "Chickfila"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "Arby's",
+      "Arbys"
+     ]
+    },
+    {
+     "rank": 18,
+     "texts": [
+      "Jersey Mike's",
+      "Jersey Mikes"
+     ]
+    },
+    {
+     "rank": 19,
+     "texts": [
+      "Popeyes",
+      "Popeye's"
+     ]
+    },
+    {
+     "rank": 20,
+     "texts": [
+      "Jimmy John's",
+      "Jimmy Johns"
+     ]
+    }
+   ],
+   "unlisted": [
+    "In-N-Out",
+    "Five Guys",
+    "Whataburger",
+    "Jack in the Box",
+    "Panera Bread"
+   ],
+   "source": "QSR 50 (2026), US units at year-end 2025: Subway 18,773, Starbucks 16,860, McDonald's 13,706, Dunkin' 9,999, Taco Bell 7,784…",
+   "sourceUrl": "https://www.qsrmagazine.com/story/qsr-50-2026-top-50-fast-food-chains-ranked-by-sales/"
+  },
+  {
+   "id": 537,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "In the 2024-25 Premier League season, what % of matches ended in a draw?",
+   "answer": 24,
+   "note": "93 of the 380 games finished level.",
+   "finale": false,
+   "source": "Premier League 2024-25 results: 93 draws in 380 matches",
+   "sourceUrl": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Premier_League"
+  },
+  {
+   "id": 538,
+   "kind": "guess",
+   "category": "Health",
+   "text": "On average, what % of the water you take in each day comes from food, not drinks?",
+   "answer": 20,
+   "note": "Cucumbers, lettuce and watermelon are more than 90% water.",
+   "finale": false,
+   "source": "Mayo Clinic, Water: how much should you drink every day? — food provides about 20% of daily fluid intake",
+   "sourceUrl": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256"
+  },
+  {
+   "id": 539,
+   "kind": "text",
+   "category": "Music",
+   "text": "Name the #1 artist with the most Grammy wins ever.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Beyoncé",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Beyoncé",
+      "Beyonce"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Georg Solti",
+      "Solti"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Chick Corea",
+      "Corea"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Quincy Jones"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Alison Krauss",
+      "Krauss"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Kendrick Lamar",
+      "Kendrick"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "John Williams"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Pierre Boulez",
+      "Boulez"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Vladimir Horowitz",
+      "Horowitz"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Jay-Z",
+      "Jay Z"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Stevie Wonder"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Kanye West",
+      "Ye",
+      "Kanye"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Vince Gill"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "U2"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Taylor Swift",
+    "Michael Jackson",
+    "Adele",
+    "Bruno Mars",
+    "Billie Eilish"
+   ],
+   "source": "Recording Academy tallies after the 2026 Grammys: Beyoncé 35, Georg Solti 31, Chick Corea 29, Quincy Jones 28…",
+   "sourceUrl": "https://www.grammy.com/"
+  },
+  {
+   "id": 540,
+   "kind": "guess",
+   "category": "Music · Finale",
+   "text": "What % of the 88 keys on a standard piano are black keys?",
+   "answer": 41,
+   "note": "36 black keys and 52 white ones.",
+   "finale": true,
+   "source": "Standard 88-key piano: 36 black keys, 52 white keys",
+   "sourceUrl": "https://www.classicfm.com/discover-music/instruments/piano/why-pianos-have-88-keys/"
+  },
+  {
+   "id": 541,
+   "kind": "guess",
+   "category": "Food",
+   "text": "About what % of a Snickers bar is sugar?",
+   "answer": 53,
+   "note": "28 grams of sugar in a 52.7-gram bar.",
+   "finale": false,
+   "source": "Snickers (US) nutrition label: 28 g sugars per 52.7 g bar",
+   "sourceUrl": "https://world.openfoodfacts.org/product/0040000424314/snickers-regular"
+  },
+  {
+   "id": 542,
+   "kind": "guess",
+   "category": "World",
+   "text": "What % of the world's countries have a king, queen or other monarch as head of state?",
+   "answer": 22,
+   "note": "43 countries — and 15 of them share the same king, Charles III.",
+   "finale": false,
+   "source": "List of current monarchies: 43 of 195 sovereign states",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_current_monarchies"
+  },
+  {
+   "id": 543,
+   "kind": "text",
+   "category": "Tech",
+   "text": "Name the #1 social media platform with the most monthly active users.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Facebook",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Facebook",
+      "FB"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "WhatsApp"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Instagram",
+      "IG",
+      "Insta"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "YouTube"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "TikTok"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "WeChat",
+      "Weixin"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Telegram"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Facebook Messenger",
+      "Messenger"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Snapchat",
+      "Snap"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Douyin"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Kuaishou"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Pinterest"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "X",
+      "Twitter"
+     ]
+    }
+   ],
+   "unlisted": [
+    "LinkedIn",
+    "Reddit",
+    "Threads",
+    "Discord",
+    "BeReal"
+   ],
+   "source": "Company-reported monthly active users (DataReportal Digital 2026): Facebook ~3.07B, WhatsApp 3B+, Instagram 3B, YouTube ~2.5B+, TikTok…",
+   "sourceUrl": "https://datareportal.com/social-media-users"
+  },
+  {
+   "id": 544,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "In the NFL, what % of games are won by the betting favorite?",
+   "answer": 66,
+   "note": "About two out of three — which is why upsets feel so big.",
+   "finale": false,
+   "source": "Pinnacle, How often do favorites win?: NFL favorites won 66.2% of games",
+   "sourceUrl": "https://www.pinnacle.com/betting-resources/en/educational/how-often-do-favorites-win-in-the-nfl-nba-nhl-and-mlb?page=1"
+  },
+  {
+   "id": 545,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "What % of all reptile species are snakes?",
+   "answer": 33,
+   "note": "Lizards are the biggest group — nearly 60% of reptiles.",
+   "finale": false,
+   "source": "Reptile Database (Oct 2026): 12,687 reptile species; about 4,250 snakes",
+   "sourceUrl": "https://www.reptile-database.com/db-info/news.html"
+  },
+  {
+   "id": 546,
+   "kind": "text",
+   "category": "Food",
+   "text": "Name the #1 favorite ice cream flavor in America (2026 survey).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Chocolate",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Chocolate"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Butter Pecan",
+      "Buttered Pecan"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Vanilla"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Cookies and Cream",
+      "Cookies 'n' Cream",
+      "Cookies n Cream",
+      "Oreo"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Caramel",
+      "Salted Caramel"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Brownie"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Chocolate Chip"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Cookie Dough",
+      "Chocolate Chip Cookie Dough"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Birthday Cake",
+      "Cake Batter"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Mint Chocolate Chip",
+      "Mint Chip",
+      "Mint"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Strawberry",
+    "Rocky Road",
+    "Neapolitan",
+    "Pistachio",
+    "Coffee"
+   ],
+   "source": "IDFA National Ice Cream Trends Survey (April 2026): chocolate 38%, butter pecan 27%, then vanilla…",
+   "sourceUrl": "https://www.idfa.org/news/chocolate-returns-to-the-top-as-americas-favorite-flavor-according-to-idfas-national-ice-cream-trends-survey"
+  },
+  {
+   "id": 547,
+   "kind": "guess",
+   "category": "Tech · Finale",
+   "text": "By the end of 2026, what % of all the Bitcoin that will ever exist has been mined?",
+   "answer": 96,
+   "note": "About 20.1 million of 21 million coins — the last one won't be mined until around 2140.",
+   "finale": true,
+   "source": "The Block: about 95-96% of Bitcoin's 21 million cap has been mined",
+   "sourceUrl": "https://www.theblock.co/post/379061/bitcoins-mined-supply-95-per-cent-21-million-cap-more-century-issuance-left"
+  },
+  {
+   "id": 548,
+   "kind": "guess",
+   "category": "Stocks",
+   "text": "Since the late 1920s, what has the S&P 500's average yearly return been, compounded, in %?",
+   "answer": 10,
+   "note": "Dividends included. At 10% a year, money doubles about every 7 years.",
+   "finale": false,
+   "source": "Motley Fool Research, S&P 500 annual returns: about 10% compounded annual return since 1928",
+   "sourceUrl": "https://www.fool.com/research/sp-500-annual-returns/"
+  },
+  {
+   "id": 549,
+   "kind": "guess",
+   "category": "Health",
+   "text": "What % of your brain do you actually use?",
+   "answer": 100,
+   "note": "The \"10% of your brain\" idea is a myth — scans show every region gets used.",
+   "finale": false,
+   "source": "Scientific American, Do people only use 10 percent of their brains?",
+   "sourceUrl": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/"
+  },
+  {
+   "id": 550,
+   "kind": "text",
+   "category": "Sports",
+   "text": "Name the #1 country with the most Winter Olympic medals of all time.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Norway",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Norway"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "United States",
+      "USA",
+      "US",
+      "U.S.",
+      "America",
+      "Team USA"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Germany"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Austria"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Canada"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Soviet Union",
+      "USSR"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Sweden"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Switzerland"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Finland"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Italy"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Russia",
+      "ROC",
+      "Russian Olympic Committee"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Netherlands",
+      "Holland"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "France"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "East Germany",
+      "GDR"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Japan"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "China"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "South Korea",
+      "Korea"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Great Britain",
+    "UK",
+    "Australia",
+    "Jamaica",
+    "Brazil"
+   ],
+   "source": "All-time Winter Olympic medal table (through Milano Cortina 2026): Norway 447, USA 363, Germany 294, Austria 268, Canada 242…",
+   "sourceUrl": "https://www.topendsports.com/events/winter/medal-tally/all-time.htm"
+  },
+  {
+   "id": 551,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "What % of all the medals at the Paris 2024 Olympics went to the US?",
+   "answer": 12,
+   "note": "126 medals out of 1,044 — the most of any country.",
+   "finale": false,
+   "source": "Paris 2024 medal table: United States 126 of 1,044 medals",
+   "sourceUrl": "https://www.npr.org/2024/08/11/nx-s1-5071150/paris-olympics-medal-total-us-gold"
+  },
+  {
+   "id": 552,
+   "kind": "guess",
+   "category": "World",
+   "text": "What % of the world's 195 countries are in Africa?",
+   "answer": 28,
+   "note": "54 countries — more than any other continent.",
+   "finale": false,
+   "source": "54 African countries of 195 recognised countries",
+   "sourceUrl": "https://worldometers.info/geography/how-many-countries-in-africa/"
+  },
+  {
+   "id": 553,
+   "kind": "text",
+   "category": "Pop culture",
+   "text": "Name the #1 most-viewed video on YouTube.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Baby Shark Dance",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Baby Shark Dance",
+      "Baby Shark",
+      "Pinkfong"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Wheels on the Bus",
+      "Wheels on the Bus CoComelon"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Despacito"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Bath Song"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Johny Johny Yes Papa",
+      "Johnny Johnny Yes Papa"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "See You Again"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Phonics Song with Two Words",
+      "Phonics Song"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Shape of You"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Learning Colors – Colorful Eggs on a Farm",
+      "Colorful Eggs",
+      "Learning Colors"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Gangnam Style"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Uptown Funk"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Charlie Bit My Finger",
+    "Me at the zoo",
+    "Hello",
+    "Friday",
+    "MrBeast"
+   ],
+   "source": "Most-viewed YouTube videos (Dec 2026): Baby Shark Dance 17.7B, Wheels on the Bus (CoComelon) ~9.7B, Despacito 9.2B, Bath Song ~7.6B…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
+  },
+  {
+   "id": 554,
+   "kind": "guess",
+   "category": "Science · Finale",
+   "text": "What % of an 18-karat gold ring is pure gold?",
+   "answer": 75,
+   "note": "18 of 24 parts — that's why it's stamped \"750\".",
+   "finale": true,
+   "source": "Assay Office: 18 carat gold is 750 parts per thousand gold",
+   "sourceUrl": "https://www.theassayoffice.co.uk/our-services/hallmarking/gold-assay-and-hallmarking/"
+  },
+  {
+   "id": 555,
+   "kind": "guess",
+   "category": "Food",
+   "text": "About what % of a Big Mac's calories come from fat?",
+   "answer": 53,
+   "note": "34 grams of fat — about 306 of its 580 calories.",
+   "finale": false,
+   "source": "McDonald's US, Big Mac nutrition: 580 calories, 34 g fat",
+   "sourceUrl": "https://www.mcdonalds.com/us/en-us/product/big-mac.html"
+  },
+  {
+   "id": 556,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "Of all the species checked for the IUCN Red List, what % are threatened with extinction?",
+   "answer": 28,
+   "note": "More than 49,000 species — and the list grows every year.",
+   "finale": false,
+   "source": "IUCN Red List update (July 2026): 49,505 of 175,909 assessed species are threatened",
+   "sourceUrl": "https://iucn.org/press-release/202607/desert-frog-deep-sea-molluscs-remarkable-species-risk-iucn-red-list"
+  },
+  {
+   "id": 557,
+   "kind": "text",
+   "category": "Cars",
+   "text": "Name the #1 best-selling car brand in the world in 2025.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Toyota",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Toyota"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Volkswagen",
+      "VW"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Ford"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Hyundai"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "BYD"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Honda"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Nissan"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Kia"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Chevrolet",
+      "Chevy"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Geely"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Tesla",
+    "Mercedes-Benz",
+    "Mercedes",
+    "BMW",
+    "Lexus"
+   ],
+   "source": "Focus2move, World car brands ranking 2025: Toyota 10.6% share, Volkswagen 5.5%, Ford 4.4%…",
+   "sourceUrl": "https://www.focus2move.com/world-cars-brand-ranking-2025/"
+  },
+  {
+   "id": 558,
+   "kind": "guess",
+   "category": "Clothes",
+   "text": "From 2000 to 2015, by what % did the number of times a piece of clothing gets worn before it's thrown out drop?",
+   "answer": 36,
+   "note": "Clothing production roughly doubled over the same years.",
+   "finale": false,
+   "source": "Ellen MacArthur Foundation, A New Textiles Economy (2017): average times a garment is worn fell 36%",
+   "sourceUrl": "https://www.ellenmacarthurfoundation.org/a-new-textiles-economy"
+  },
+  {
+   "id": 559,
+   "kind": "guess",
+   "category": "Travel",
+   "text": "About what % of Americans have a valid passport?",
+   "answer": 50,
+   "note": "In 1990 it was only about 5%.",
+   "finale": false,
+   "source": "ShareAmerica (US State Dept), 2026: about half of Americans hold a valid passport",
+   "sourceUrl": "https://share.america.gov/us-passports-through-250-years/"
+  },
+  {
+   "id": 560,
+   "kind": "text",
+   "category": "Culture",
+   "text": "Name the #1 best-selling book series of all time.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Harry Potter",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Harry Potter"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Goosebumps"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Diary of a Wimpy Kid",
+      "Wimpy Kid"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Perry Mason"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "The Berenstain Bears",
+      "Berenstain Bears",
+      "Berenstein Bears"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Choose Your Own Adventure"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Sweet Valley High"
+     ]
+    }
+   ],
+   "unlisted": [
+    "The Lord of the Rings",
+    "The Hunger Games",
+    "Percy Jackson",
+    "Dog Man",
+    "A Song of Ice and Fire"
+   ],
+   "source": "Best-selling book series (publisher figures): Harry Potter 600M+, Goosebumps 400M+, Diary of a Wimpy Kid ~300M, Perry Mason ~300M, Berenstain Bears ~260M…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_best-selling_books"
+  },
+  {
+   "id": 561,
+   "kind": "guess",
+   "category": "Sports · Finale",
+   "text": "In a typical 3-hour NFL broadcast, what % of the time is the ball actually in play?",
+   "answer": 6,
+   "note": "About 11 minutes of action. Players standing around takes about an hour.",
+   "finale": true,
+   "source": "Wall Street Journal study (2010): about 11 minutes of action in a typical broadcast",
+   "sourceUrl": "https://www.foxsports.com/stories/nfl/football-games-have-11-minutes-of-action"
+  },
+  {
+   "id": 562,
+   "kind": "guess",
+   "category": "Tech",
+   "text": "What % of all mobile data used worldwide is video?",
+   "answer": 75,
+   "note": "Short videos and streaming eat most of your data plan.",
+   "finale": false,
+   "source": "Ericsson Mobility Report 2025: video is about three-quarters of mobile data traffic",
+   "sourceUrl": "https://www.ericsson.com/en/reports-and-papers/mobility-report/dataforecasts/mobile-traffic-update"
+  },
+  {
+   "id": 563,
+   "kind": "guess",
+   "category": "Health",
+   "text": "In an average adult man, what % of body weight is skeletal muscle?",
+   "answer": 38,
+   "note": "For women it's about 31%.",
+   "finale": false,
+   "source": "Janssen et al., J Appl Physiol 2000: skeletal muscle 38.4% of body mass in men, 30.6% in women",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/10904038/"
+  },
+  {
+   "id": 564,
+   "kind": "text",
+   "category": "Holidays",
+   "text": "Name the #1 most-streamed Christmas song on Spotify.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "All I Want for Christmas Is You",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "All I Want for Christmas Is You",
+      "All I Want for Christmas",
+      "AIWFCIY"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Last Christmas"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Santa Tell Me"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Snowman"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Jingle Bell Rock"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Rockin' Around the Christmas Tree",
+      "Rocking Around the Christmas Tree",
+      "Rockin Around the Christmas Tree"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "It's Beginning to Look a Lot Like Christmas",
+      "Beginning to Look a Lot Like Christmas"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "It's the Most Wonderful Time of the Year",
+      "Most Wonderful Time of the Year"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Mistletoe"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Underneath the Tree"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Jingle Bells",
+    "Silent Night",
+    "White Christmas",
+    "Santa Baby",
+    "Frosty the Snowman"
+   ],
+   "source": "Spotify all-time streams (Nov 2026): All I Want for Christmas Is You 2.57B, Last Christmas 2.29B, Santa Tell Me 1.55B, Snowman 1.54B…",
+   "sourceUrl": "https://newsroom.spotify.com/2026-10-01/holiday-listening-trends/"
+  },
+  {
+   "id": 565,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "In the 2024-25 NBA season, what % of all shots were 3-pointers?",
+   "answer": 42,
+   "note": "About 37.6 threes a game — in 1980 it was under 3.",
+   "finale": false,
+   "source": "Basketball-Reference, NBA league averages 2024-25: 37.6 3PA of 89.2 FGA",
+   "sourceUrl": "https://www.basketball-reference.com/leagues/NBA_stats_per_game.html"
+  },
+  {
+   "id": 566,
+   "kind": "guess",
+   "category": "Stocks",
+   "text": "Over 15 years, what % of US large-company stock funds did worse than the S&P 500?",
+   "answer": 90,
+   "note": "That's why so many people just buy an index fund.",
+   "finale": false,
+   "source": "S&P Dow Jones Indices, SPIVA U.S. Scorecard: about 90% of large-cap funds underperformed over 15 years",
+   "sourceUrl": "https://www.spglobal.com/spdji/en/research-insights/spiva/"
+  },
+  {
+   "id": 567,
+   "kind": "text",
+   "category": "Cars",
+   "text": "Name the #1 best-selling vehicle in the US in 2025.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Ford F-Series",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Ford F-Series",
+      "F-150",
+      "F150",
+      "Ford F-150",
+      "F-Series",
+      "Ford F150"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Chevrolet Silverado",
+      "Silverado",
+      "Chevy Silverado"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Toyota RAV4",
+      "RAV4"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Honda CR-V",
+      "CRV",
+      "Honda CRV"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Ram Pickup",
+      "Ram",
+      "Ram 1500",
+      "Dodge Ram"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "GMC Sierra",
+      "Sierra"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Tesla Model Y",
+      "Model Y"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Toyota Camry",
+      "Camry"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Toyota Tacoma",
+      "Tacoma"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Chevrolet Equinox",
+      "Equinox",
+      "Chevy Equinox"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Toyota Corolla",
+      "Corolla"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Honda Civic",
+      "Civic"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Hyundai Tucson",
+      "Tucson"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Ford Explorer",
+      "Explorer"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Nissan Rogue",
+      "Rogue"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Jeep Grand Cherokee",
+      "Grand Cherokee"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "Chevrolet Trax",
+      "Trax"
+     ]
+    },
+    {
+     "rank": 18,
+     "texts": [
+      "Subaru Crosstrek",
+      "Crosstrek"
+     ]
+    },
+    {
+     "rank": 19,
+     "texts": [
+      "Kia Sportage",
+      "Sportage"
+     ]
+    },
+    {
+     "rank": 20,
+     "texts": [
+      "Subaru Forester",
+      "Forester"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Toyota Highlander",
+    "Honda Accord",
+    "Chevy Tahoe",
+    "Ford Bronco",
+    "Jeep Cherokee"
+   ],
+   "source": "CarPro, Top 25 best-selling vehicles of 2025: Ford F-Series 828,000, Chevy Silverado 558,709, Toyota RAV4 479,288, Honda CR-V 403,768…",
+   "sourceUrl": "https://www.carpro.com/blog/top-25-best-selling-models-of-2025"
+  },
+  {
+   "id": 568,
+   "kind": "guess",
+   "category": "World · Finale",
+   "text": "What % of the world's national flags have red in them?",
+   "answer": 74,
+   "note": "Red is the most common flag colour, then white and blue.",
+   "finale": true,
+   "source": "Guinness World Records: red appears on 74% of national flags",
+   "sourceUrl": "https://www.guinnessworldrecords.com/world-records/450711-most-commonly-used-colour-in-national-flags"
+  },
+  {
+   "id": 569,
+   "kind": "guess",
+   "category": "Food",
+   "text": "About what % of a plain salted potato chip is fat?",
+   "answer": 35,
+   "note": "About 10 grams of fat in a 1-ounce bag.",
+   "finale": false,
+   "source": "USDA, potato chips, plain, salted: 34 g fat per 100 g; Lay's Classic: 10 g fat per 28 g",
+   "sourceUrl": "https://www.kroger.com/p/lay-s-classic-potato-chips/0002840034420"
+  },
+  {
+   "id": 570,
+   "kind": "guess",
+   "category": "Space",
+   "text": "What % of the planets in our Solar System have at least one moon?",
+   "answer": 75,
+   "note": "Only Mercury and Venus have none. Saturn has more than 270.",
+   "finale": false,
+   "source": "NASA Space Place: Mercury and Venus have no moons",
+   "sourceUrl": "https://spaceplace.nasa.gov/how-many-moons"
+  },
+  {
+   "id": 571,
+   "kind": "text",
+   "category": "Holidays",
+   "text": "Name the #1 highest-grossing Christmas movie of all time.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "The Grinch",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "The Grinch",
+      "Grinch",
+      "Dr. Seuss' The Grinch",
+      "The Grinch 2018"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Home Alone"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Alvin and the Chipmunks"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Home Alone 2: Lost in New York",
+      "Home Alone 2"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "How the Grinch Stole Christmas",
+      "Jim Carrey Grinch"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "A Christmas Carol",
+      "Disney's A Christmas Carol"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "The Polar Express",
+      "Polar Express"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Love Actually"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Elf"
+     ]
+    }
+   ],
+   "unlisted": [
+    "It's a Wonderful Life",
+    "The Nightmare Before Christmas",
+    "Klaus",
+    "Jingle All the Way",
+    "National Lampoon's Christmas Vacation"
+   ],
+   "source": "Worldwide box office: The Grinch (2018) ~$540M, Home Alone ~$477M, Alvin and the Chipmunks ~$365M, Home Alone 2 ~$359M, How the Grinch Stole Christmas (2000) ~$345M…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Christmas_films"
+  },
+  {
+   "id": 572,
+   "kind": "guess",
+   "category": "Clothes",
+   "text": "What % of the clothes and shoes bought in the US are imported?",
+   "answer": 97,
+   "note": "Almost everything in an American closet was made somewhere else.",
+   "finale": false,
+   "source": "American Apparel & Footwear Association: about 97% of apparel and footwear sold in the US is imported",
+   "sourceUrl": "https://www.aafaglobal.org/"
+  },
+  {
+   "id": 573,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "According to the IUCN, what % of mammal species are threatened with extinction?",
+   "answer": 26,
+   "note": "Amphibians have it worst: about 41% are threatened.",
+   "finale": false,
+   "source": "IUCN Red List (2026-1): 26% of mammal species threatened",
+   "sourceUrl": "https://www.iucnredlist.org/"
+  },
+  {
+   "id": 574,
+   "kind": "text",
+   "category": "Animals",
+   "text": "Name the #1 largest species of wild cat.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Tiger",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Tiger",
+      "Siberian tiger",
+      "Bengal tiger",
+      "Amur tiger"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Lion"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Jaguar"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Cougar",
+      "Puma",
+      "Mountain lion"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Leopard"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Cheetah"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Snow leopard"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Eurasian lynx",
+      "Lynx"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Clouded leopard"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Ocelot"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Liger",
+    "Panther",
+    "Bobcat",
+    "Smilodon",
+    "House cat"
+   ],
+   "source": "Wikipedia, List of largest cats (typical adult weight): tiger ~173 kg, lion ~146 kg, jaguar ~86 kg…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_largest_cats"
+  },
+  {
+   "id": 575,
+   "kind": "guess",
+   "category": "Games · Finale",
+   "text": "On a Monopoly board, what % of the 40 spaces can you buy?",
+   "answer": 70,
+   "note": "28 of them: 22 streets, 4 railroads and 2 utilities.",
+   "finale": true,
+   "source": "Standard Monopoly board: 28 of 40 spaces are purchasable",
+   "sourceUrl": "https://simple.wikipedia.org/wiki/Monopoly_(game)"
+  },
+  {
+   "id": 576,
+   "kind": "guess",
+   "category": "Holidays",
+   "text": "Among US homes that put up a Christmas tree, about what % use an artificial one?",
+   "answer": 80,
+   "note": "That share has stayed around 80% for about 15 years.",
+   "finale": false,
+   "source": "American Christmas Tree Association / Ipsos (2025), reported by AP: about 80% of tree-displaying households use artificial",
+   "sourceUrl": "https://christmastreeassociation.org/press-releases/survey-finds-artificial-christmas-trees-continue-to-dominate-us-holiday-dcor"
+  },
+  {
+   "id": 577,
+   "kind": "guess",
+   "category": "Health",
+   "text": "On average, about what % of an adult's sleep is REM (dreaming) sleep?",
+   "answer": 22,
+   "note": "REM periods get longer as the night goes on, so most dreaming happens toward morning.",
+   "finale": false,
+   "source": "NIH / NCBI Bookshelf, Sleep Disorders and Sleep Deprivation: REM is 20-25% of adult sleep",
+   "sourceUrl": "https://www.ncbi.nlm.nih.gov/books/NBK19956/"
+  },
+  {
+   "id": 578,
+   "kind": "text",
+   "category": "Money",
+   "text": "Name the #1 richest person in the world (Forbes 2026 list).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Elon Musk",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Elon Musk",
+      "Musk",
+      "Elon"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Larry Page",
+      "Page"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Sergey Brin",
+      "Brin"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Jeff Bezos",
+      "Bezos"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Mark Zuckerberg",
+      "Zuckerberg",
+      "Zuck"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Larry Ellison",
+      "Ellison"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Bernard Arnault",
+      "Arnault"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Jensen Huang",
+      "Huang"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Warren Buffett",
+      "Buffett",
+      "Warren Buffet"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Amancio Ortega",
+      "Ortega"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Rob Walton"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Jim Walton"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Michael Dell",
+      "Dell"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Alice Walton"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Steve Ballmer",
+      "Ballmer"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Carlos Slim",
+      "Slim"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "Changpeng Zhao",
+      "CZ"
+     ]
+    },
+    {
+     "rank": 18,
+     "texts": [
+      "Michael Bloomberg",
+      "Bloomberg"
+     ]
+    },
+    {
+     "rank": 19,
+     "texts": [
+      "Bill Gates",
+      "Gates"
+     ]
+    },
+    {
+     "rank": 20,
+     "texts": [
+      "Françoise Bettencourt Meyers",
+      "Bettencourt Meyers",
+      "Bettencourt"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Mukesh Ambani",
+    "Gautam Adani",
+    "Sam Altman",
+    "Oprah Winfrey",
+    "Taylor Swift"
+   ],
+   "source": "Forbes World's Billionaires 2026 (March): Elon Musk $839B, Larry Page $257B, Sergey Brin $237B, Jeff Bezos $224B, Mark Zuckerberg $222B…",
+   "sourceUrl": "https://www.forbes.com/sites/chasewithorn/2026/03/10/forbes-worlds-billionaires-list-2026-the-top-200/"
+  },
+  {
+   "id": 579,
+   "kind": "guess",
+   "category": "Money",
+   "text": "About what % of the world's adults are US-dollar millionaires?",
+   "answer": 1,
+   "note": "About 60 million people.",
+   "finale": false,
+   "source": "UBS Global Wealth Report 2025: about 60 million millionaires, about 1% of adults",
+   "sourceUrl": "https://www.ubs.com/global/en/wealthmanagement/insights/global-wealth-report.html"
+  },
+  {
+   "id": 580,
+   "kind": "guess",
+   "category": "Nature",
+   "text": "Since humans began farming, about what % of the world's trees have been cut down?",
+   "answer": 46,
+   "note": "About 3 trillion trees are still standing — roughly 400 per person.",
+   "finale": false,
+   "source": "Crowther et al., Nature 2015: tree numbers have fallen about 46% since the start of human civilization",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26331545/"
+  },
+  {
+   "id": 581,
+   "kind": "text",
+   "category": "Animals",
+   "text": "Name the #1 deadliest animal to humans.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Mosquito",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Mosquito",
+      "Mosquitoes"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Humans",
+      "Human",
+      "People"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Snakes",
+      "Snake"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Dogs",
+      "Dog"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Freshwater snails",
+      "Snail",
+      "Snails"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Kissing bugs",
+      "Assassin bug",
+      "Assassin bugs",
+      "Kissing bug"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Sandflies",
+      "Sandfly",
+      "Sand fly"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Roundworms",
+      "Roundworm",
+      "Ascaris"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Scorpions",
+      "Scorpion"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Tapeworms",
+      "Tapeworm"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Tsetse fly",
+      "Tsetse flies",
+      "Tsetse"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Elephants",
+      "Elephant"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Crocodiles",
+      "Crocodile",
+      "Croc"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Hippopotamus",
+      "Hippo",
+      "Hippos"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Bears",
+      "Bear"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Sharks",
+      "Shark"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Lions",
+    "Wolves",
+    "Jellyfish",
+    "Spiders",
+    "Box jellyfish"
+   ],
+   "source": "Our World in Data, deadliest animals (deaths per year): mosquitoes ~760,000, humans ~600,000, snakes ~100,000, dogs ~40,000…",
+   "sourceUrl": "https://archive.ourworldindata.org/20260309-000239/deadliest-animals.html"
+  },
+  {
+   "id": 582,
+   "kind": "guess",
+   "category": "Travel · Finale",
+   "text": "In 2025, what % of airline seats worldwide were filled?",
+   "answer": 84,
+   "note": "A record — that's why the middle seat is rarely empty.",
+   "finale": true,
+   "source": "IATA, 2025 full-year passenger results: load factor 83.6%",
+   "sourceUrl": "https://www.iata.org/en/pressroom/2026-releases/2026-01-29-02"
+  },
+  {
+   "id": 583,
+   "kind": "guess",
+   "category": "Business",
+   "text": "What % of Alphabet's (Google's parent company) 2025 revenue came from ads?",
+   "answer": 73,
+   "note": "Google Cloud is the fastest-growing part of the rest.",
+   "finale": false,
+   "source": "Alphabet FY2025 Form 10-K: advertising about 73% of total revenue",
+   "sourceUrl": "https://abc.xyz/investor/"
+  },
+  {
+   "id": 584,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "In the NBA, what % of games does the home team win?",
+   "answer": 54,
+   "note": "Home-court advantage has shrunk — it was over 60% in the 1980s.",
+   "finale": false,
+   "source": "2024-25 NBA season: home teams won 54.4% of games",
+   "sourceUrl": "https://athlonsports.com/nba/storylines-from-2024-25-season-carry-into-2025-26"
+  },
+  {
+   "id": 585,
+   "kind": "text",
+   "category": "Travel",
+   "text": "Name the #1 most-visited city in the world by international visitors.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Bangkok",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Bangkok"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Hong Kong"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "London"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Macao",
+      "Macau"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Istanbul"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Dubai"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Mecca",
+      "Makkah"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Antalya"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Paris"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Kuala Lumpur",
+      "KL"
+     ]
+    }
+   ],
+   "unlisted": [
+    "New York",
+    "NYC",
+    "Tokyo",
+    "Rome",
+    "Singapore",
+    "Las Vegas"
+   ],
+   "source": "Euromonitor, Top 100 City Destinations (Dec 2025): Bangkok 30.3M, Hong Kong 23.2M, London 22.7M, Macao 20.4M, Istanbul 19.7M…",
+   "sourceUrl": "https://www.euromonitor.com/newsroom/press-releases/december-2025/euromonitor-international-unveils-worlds-top-100-city-destinations-for-2025"
+  },
+  {
+   "id": 586,
+   "kind": "guess",
+   "category": "Tech",
+   "text": "What % of all cars on the world's roads are electric or plug-in hybrid?",
+   "answer": 5,
+   "note": "Even though about 1 in 4 new cars sold is now electric, old cars take years to replace.",
+   "finale": false,
+   "source": "IEA, Global EV Outlook 2026: about 5% of the global car stock at the end of 2025",
+   "sourceUrl": "https://www.iea.org/reports/global-ev-outlook-2026/executive-summary"
+  },
+  {
+   "id": 587,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "According to the pet industry's national survey, what % of US households have a pet?",
+   "answer": 71,
+   "note": "Dogs are the most common, in about half of US homes.",
+   "finale": false,
+   "source": "American Pet Products Association, National Pet Owners Survey 2025: 94 million households (71%)",
+   "sourceUrl": "https://americanpetproducts.org/industry-trends-and-stats"
+  },
+  {
+   "id": 588,
+   "kind": "text",
+   "category": "Gaming",
+   "text": "Name the #1 best-selling video game console of all time.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "PlayStation 2",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "PlayStation 2",
+      "PS2"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Nintendo Switch",
+      "Switch",
+      "Switch 1"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Nintendo DS",
+      "DS",
+      "NDS"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Game Boy",
+      "Game Boy Color",
+      "GB",
+      "GBC"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "PlayStation 4",
+      "PS4"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "PlayStation",
+      "PS1",
+      "PSX",
+      "PS One"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Wii",
+      "Nintendo Wii"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "PlayStation 5",
+      "PS5"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "PlayStation 3",
+      "PS3"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Xbox 360",
+      "360"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Game Boy Advance",
+      "GBA"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "PSP",
+      "PlayStation Portable"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Nintendo 3DS",
+      "3DS"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "NES",
+      "Nintendo Entertainment System",
+      "Famicom"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Xbox One"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "SNES",
+      "Super Nintendo",
+      "Super Famicom"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Nintendo Switch 2",
+    "Switch 2",
+    "Nintendo 64",
+    "GameCube",
+    "Sega Genesis",
+    "Xbox Series X"
+   ],
+   "source": "Sony / Nintendo sales figures (late 2026): PlayStation 2 160M+, Nintendo Switch 157.2M, Nintendo DS 154.0M, Game Boy 118.7M, PS4 117.2M…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles"
+  },
+  {
+   "id": 589,
+   "kind": "guess",
+   "category": "Tech · Finale",
+   "text": "What % of all Wikipedia articles are in English?",
+   "answer": 11,
+   "note": "About 7 million of roughly 68 million articles, across more than 300 languages.",
+   "finale": true,
+   "source": "Wikimedia Meta-Wiki, List of Wikipedias: English ~7.2M of ~68M articles",
+   "sourceUrl": "https://meta.wikimedia.org/wiki/List_of_Wikipedias"
+  },
+  {
+   "id": 590,
+   "kind": "guess",
+   "category": "Culture",
+   "text": "About what % of the letters in typical English text are the letter E?",
+   "answer": 13,
+   "note": "About 1 in every 8 letters — that's why E is worth just 1 point in Scrabble.",
+   "finale": false,
+   "source": "Letter frequency (Lewand): E = 12.7% of letters in English text",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Letter_frequency"
+  },
+  {
+   "id": 591,
+   "kind": "guess",
+   "category": "Business",
+   "text": "About what % of McDonald's restaurants are owned and run by franchisees, not the company?",
+   "answer": 95,
+   "note": "McDonald's makes much of its money as a landlord, owning the land under many of its restaurants.",
+   "finale": false,
+   "source": "McDonald's 2024 Form 10-K: about 95% of 43,477 restaurants are franchised",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm"
+  },
+  {
+   "id": 592,
+   "kind": "text",
+   "category": "Food",
+   "text": "Name the #1 most-produced fruit in the world (not counting tomatoes).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Bananas",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Bananas",
+      "Banana"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Watermelons",
+      "Watermelon"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Apples",
+      "Apple"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Grapes",
+      "Grape"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Oranges",
+      "Orange"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Coconuts",
+      "Coconut"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Mangoes",
+      "Mango",
+      "Mangos"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Mandarins",
+      "Mandarin",
+      "Tangerine",
+      "Tangerines",
+      "Clementine",
+      "Clementines",
+      "Satsuma"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Plantains",
+      "Plantain"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Pineapples",
+      "Pineapple"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Tomato",
+    "Tomatoes",
+    "Strawberries",
+    "Pears",
+    "Lemons",
+    "Avocados"
+   ],
+   "source": "FAO production data 2024: bananas 139M tonnes, watermelons 105M, apples 98M, grapes 76M, oranges 67M…",
+   "sourceUrl": "https://www.statista.com/statistics/264001/worldwide-production-of-fruit-by-variety/"
+  },
+  {
+   "id": 593,
+   "kind": "guess",
+   "category": "Health",
+   "text": "An adult has 32 teeth. What % of them are incisors (the flat front teeth)?",
+   "answer": 25,
+   "note": "8 incisors, 4 canines, 8 premolars and 12 molars.",
+   "finale": false,
+   "source": "Cleveland Clinic, Teeth: adults have 8 incisors of 32 teeth",
+   "sourceUrl": "https://my.clevelandclinic.org/health/body/24655-teeth"
+  },
+  {
+   "id": 594,
+   "kind": "guess",
+   "category": "Business",
+   "text": "About what % of orders at Starbucks' US company-run stores are placed ahead in the app?",
+   "answer": 33,
+   "note": "About one in three drinks is ordered before you walk in.",
+   "finale": false,
+   "source": "Starbucks Q4 FY2026 results: Mobile Order & Pay about one-third of US company-operated transactions",
+   "sourceUrl": "https://investor.starbucks.com/"
+  },
+  {
+   "id": 595,
+   "kind": "text",
+   "category": "Music",
+   "text": "Name the #1 most-streamed artist in Spotify history (according to Spotify).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Taylor Swift",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Taylor Swift",
+      "Taylor",
+      "T Swift"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Bad Bunny"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Drake"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "The Weeknd",
+      "Weeknd"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Ariana Grande",
+      "Ariana"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Ed Sheeran"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Justin Bieber",
+      "Bieber"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Billie Eilish"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Eminem"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Kanye West",
+      "Ye",
+      "Kanye"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Travis Scott"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "BTS"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Post Malone"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Bruno Mars"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "J Balvin"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Rihanna"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "Coldplay"
+     ]
+    },
+    {
+     "rank": 18,
+     "texts": [
+      "Kendrick Lamar"
+     ]
+    },
+    {
+     "rank": 19,
+     "texts": [
+      "Future"
+     ]
+    },
+    {
+     "rank": 20,
+     "texts": [
+      "Juice WRLD"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Michael Jackson",
+    "The Beatles",
+    "Beyoncé",
+    "Arijit Singh",
+    "Sabrina Carpenter"
+   ],
+   "source": "Spotify's official all-time most-streamed artists (April 2026): Taylor Swift, Bad Bunny, Drake, The Weeknd, Ariana Grande…",
+   "sourceUrl": "https://www.billboard.com/business/streaming/spotify-most-streamed-artists-songs-albums-swift-bad-bunny-1236229726/"
+  },
+  {
+   "id": 596,
+   "kind": "guess",
+   "category": "Business · Finale",
+   "text": "What % of the items sold on Amazon come from independent sellers, not Amazon itself?",
+   "answer": 61,
+   "note": "Millions of small businesses sell through Amazon's store.",
+   "finale": true,
+   "source": "Amazon quarterly results (Q3 2026): third-party sellers 61% of paid units",
+   "sourceUrl": "https://ir.aboutamazon.com/"
+  },
+  {
+   "id": 597,
+   "kind": "guess",
+   "category": "Games",
+   "text": "In a standard 52-card deck, what % of the cards are face cards (jacks, queens and kings)?",
+   "answer": 23,
+   "note": "12 of 52. The king of hearts is the only king without a moustache.",
+   "finale": false,
+   "source": "Standard 52-card deck: 12 face cards",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Standard_52-card_deck"
+  },
+  {
+   "id": 598,
+   "kind": "guess",
+   "category": "Food",
+   "text": "What % of US adults drank coffee in the past day?",
+   "answer": 66,
+   "note": "Coffee beats bottled water as Americans' most-drunk beverage.",
+   "finale": false,
+   "source": "National Coffee Association, National Coffee Data Trends 2025: 66% of US adults drank coffee in the past day",
+   "sourceUrl": "https://ncausa.org/Newsroom/Grounds-for-celebration-Americans-remain-committed-to-coffee"
+  },
+  {
+   "id": 599,
+   "kind": "text",
+   "category": "Travel",
+   "text": "Name the #1 most-visited theme park in the world.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Magic Kingdom",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Magic Kingdom",
+      "Disney World",
+      "Walt Disney World",
+      "Magic Kingdom Park"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Disneyland",
+      "Disneyland Park",
+      "Disneyland Anaheim",
+      "Disneyland California"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Universal Studios Japan",
+      "USJ",
+      "Universal Japan"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Tokyo Disneyland"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Shanghai Disneyland"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Chimelong Ocean Kingdom",
+      "Chimelong"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Tokyo DisneySea",
+      "DisneySea"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "EPCOT",
+      "Epcot"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Disneyland Paris"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Disney's Hollywood Studios",
+      "Hollywood Studios"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Disney California Adventure",
+      "California Adventure",
+      "DCA"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Cedar Point",
+    "Six Flags Magic Mountain",
+    "Hong Kong Disneyland",
+    "Busch Gardens",
+    "Epic Universe"
+   ],
+   "source": "TEA Global Experience Index 2025 (Oct 2026): Magic Kingdom 17.8M, Disneyland 17.4M, Universal Studios Japan 16.0M, Tokyo Disneyland 15.2M…",
+   "sourceUrl": "https://www.fantasylandnews.com/2026/10/27/magic-kingdom-remains-the-worlds-most-visited-theme-park-where-every-disney-park-ranks/"
+  },
+  {
+   "id": 600,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "In an average Premier League match (stoppage time included), what % of the time is the ball in play?",
+   "answer": 57,
+   "note": "About 57 minutes of actual football out of nearly 100.",
+   "finale": false,
+   "source": "Premier League 2024-25: average match 99:56, ball in play 57:05",
+   "sourceUrl": "https://www.premierleague.com/news/4271974"
+  },
+  {
+   "id": 601,
+   "kind": "guess",
+   "category": "Clothes",
+   "text": "About what % of all clothing fibre made worldwide is polyester?",
+   "answer": 59,
+   "note": "Polyester is a plastic — the same PET used in drink bottles.",
+   "finale": false,
+   "source": "Textile Exchange, Materials Market Report 2025: polyester 59% of global fibre production",
+   "sourceUrl": "https://textileexchange.org/knowledge-center/reports/materials-market-report-2025/"
+  },
+  {
+   "id": 602,
+   "kind": "text",
+   "category": "Pop culture",
+   "text": "Name the #1 most-watched Netflix series ever (any language).",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Squid Game",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Squid Game",
+      "Squid Games"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Wednesday"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Adolescence"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Stranger Things"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "I Will Find You"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Dahmer",
+      "Monster: The Jeffrey Dahmer Story",
+      "Monster"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Bridgerton"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "The Queen's Gambit",
+      "Queen's Gambit",
+      "Queens Gambit"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Money Heist",
+      "La Casa de Papel"
+     ]
+    }
+   ],
+   "unlisted": [
+    "The Crown",
+    "Ozark",
+    "House of Cards",
+    "The Witcher",
+    "Black Mirror"
+   ],
+   "source": "Netflix Tudum, Most Popular TV (views in first 91 days): Squid Game S1 265.2M, Wednesday S1 252.1M, Adolescence 142.6M, Stranger Things 4 140.7M…",
+   "sourceUrl": "https://www.netflix.com/tudum/top10/most-popular/tv"
+  },
+  {
+   "id": 603,
+   "kind": "guess",
+   "category": "Science · Finale",
+   "text": "About what % of the 118 known elements are metals?",
+   "answer": 80,
+   "note": "About 95 of them. Only about 17 are clear non-metals.",
+   "finale": true,
+   "source": "Wikipedia, Metal: about 95 of the 118 elements are metals",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Metal"
+  },
+  {
+   "id": 604,
+   "kind": "guess",
+   "category": "Games",
+   "text": "At the start of a chess game, what % of the pieces on the board are pawns?",
+   "answer": 50,
+   "note": "16 of 32. A pawn that reaches the far side can become a queen.",
+   "finale": false,
+   "source": "Standard chess setup: 16 pawns of 32 pieces",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Chess"
+  },
+  {
+   "id": 605,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "About what % of all mammal species are bats?",
+   "answer": 20,
+   "note": "Only rodents have more species — and bats are the only mammals that truly fly.",
+   "finale": false,
+   "source": "USGS: bats make up about one-fifth of all mammal species",
+   "sourceUrl": "https://www.usgs.gov/programs/species-management-research-program/science/species-we-study-bats"
+  },
+  {
+   "id": 606,
+   "kind": "text",
+   "category": "Sports",
+   "text": "Name the #1 NBA team with the most championships.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Boston Celtics",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Boston Celtics",
+      "Celtics",
+      "Boston"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Los Angeles Lakers",
+      "Lakers",
+      "LA Lakers"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Golden State Warriors",
+      "Warriors",
+      "Golden State"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Chicago Bulls",
+      "Bulls",
+      "Chicago"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "San Antonio Spurs",
+      "Spurs",
+      "San Antonio"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "New York Knicks",
+      "Knicks",
+      "New York"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Miami Heat",
+      "Heat",
+      "Miami"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Detroit Pistons",
+      "Pistons",
+      "Detroit"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Philadelphia 76ers",
+      "76ers",
+      "Sixers",
+      "Philadelphia"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Oklahoma City Thunder",
+      "Thunder",
+      "OKC",
+      "SuperSonics",
+      "Seattle"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Milwaukee Bucks",
+      "Bucks",
+      "Milwaukee"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Houston Rockets",
+      "Rockets",
+      "Houston"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Denver Nuggets",
+      "Nuggets",
+      "Denver"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Toronto Raptors",
+      "Raptors",
+      "Toronto"
+     ]
+    },
+    {
+     "rank": 15,
+     "texts": [
+      "Cleveland Cavaliers",
+      "Cavaliers",
+      "Cavs",
+      "Cleveland"
+     ]
+    },
+    {
+     "rank": 16,
+     "texts": [
+      "Dallas Mavericks",
+      "Mavericks",
+      "Mavs",
+      "Dallas"
+     ]
+    },
+    {
+     "rank": 17,
+     "texts": [
+      "Washington Wizards",
+      "Wizards",
+      "Bullets",
+      "Washington"
+     ]
+    },
+    {
+     "rank": 18,
+     "texts": [
+      "Portland Trail Blazers",
+      "Trail Blazers",
+      "Blazers",
+      "Portland"
+     ]
+    },
+    {
+     "rank": 19,
+     "texts": [
+      "Atlanta Hawks",
+      "Hawks",
+      "Atlanta"
+     ]
+    },
+    {
+     "rank": 20,
+     "texts": [
+      "Sacramento Kings",
+      "Kings",
+      "Sacramento"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Phoenix Suns",
+    "Utah Jazz",
+    "Indiana Pacers",
+    "Brooklyn Nets",
+    "LA Clippers"
+   ],
+   "source": "NBA champions history (through 2026): Celtics 18, Lakers 17, Warriors 7, Bulls 6, Spurs 5, Knicks 3…",
+   "sourceUrl": "https://www.nba.com/news/history-nba-champions"
+  },
+  {
+   "id": 607,
+   "kind": "guess",
+   "category": "Food",
+   "text": "In an average chicken egg, about what % of the weight is the shell?",
+   "answer": 11,
+   "note": "A shell has thousands of tiny pores so a chick can breathe.",
+   "finale": false,
+   "source": "University of Illinois Extension, Egg structure: shell 11%, white 58%, yolk 31%",
+   "sourceUrl": "https://extension.illinois.edu/eggs-structure"
+  },
+  {
+   "id": 608,
+   "kind": "guess",
+   "category": "Business",
+   "text": "About what % of Tesla's 2025 revenue came from its car business?",
+   "answer": 73,
+   "note": "2025 was Tesla's first-ever yearly revenue drop, while its energy business grew 27%.",
+   "finale": false,
+   "source": "Tesla FY2025: automotive revenue $69.5B of $94.8B total (cars, leasing and regulatory credits)",
+   "sourceUrl": "https://www.electrive.com/2026/01/29/double-digit-revenue-decline-teslas-automotive-business-contracts"
+  },
+  {
+   "id": 609,
+   "kind": "text",
+   "category": "Food",
+   "text": "Name the #1 most-produced meat in the world.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Chicken",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Chicken",
+      "Poultry"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Pork",
+      "Pig",
+      "Pig meat",
+      "Ham",
+      "Bacon"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Beef",
+      "Cattle",
+      "Cow",
+      "Steak"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Lamb",
+      "Mutton",
+      "Sheep"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Goat",
+      "Goat meat"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Duck"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Buffalo",
+      "Water buffalo"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Turkey"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Fish",
+    "Venison",
+    "Deer",
+    "Horse",
+    "Rabbit",
+    "Camel"
+   ],
+   "source": "FAO production data: chicken ~126M tonnes, pork ~125M, beef ~69M, sheep ~12M, goat ~7.5M…",
+   "sourceUrl": "https://openknowledge.fao.org/server/api/core/bitstreams/df90e6cf-4178-4361-97d4-5154a9213877/content"
+  },
+  {
+   "id": 610,
+   "kind": "guess",
+   "category": "Money · Finale",
+   "text": "What % of the US dollar's buying power has been lost since 1913?",
+   "answer": 97,
+   "note": "A 1913 dollar would be worth about $32 today.",
+   "finale": true,
+   "source": "BLS CPI: 9.9 in 1913 vs about 322 in 2025",
+   "sourceUrl": "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-"
+  },
+  {
+   "id": 611,
+   "kind": "guess",
+   "category": "Sports",
+   "text": "What % of the 30 NBA teams have never won a championship?",
+   "answer": 33,
+   "note": "10 teams — the Phoenix Suns have lost the Finals three times.",
+   "finale": false,
+   "source": "ESPN: 10 NBA franchises have never won a title (Nets, Hornets, Pacers, Clippers, Grizzlies, Timberwolves, Pelicans, Magic, Suns, Jazz)",
+   "sourceUrl": "https://www.espn.co.uk/nba/story/_/id/44333171/which-nba-teams-never-won-championship"
+  },
+  {
+   "id": 612,
+   "kind": "guess",
+   "category": "Health",
+   "text": "On average, about what % of an adult's body weight is blood?",
+   "answer": 7,
+   "note": "About 5 litres, pumped around the whole body roughly once a minute.",
+   "finale": false,
+   "source": "Healthline: blood is about 7% of body weight",
+   "sourceUrl": "https://www.healthline.com/health/how-much-blood-in-human-body"
+  },
+  {
+   "id": 613,
+   "kind": "text",
+   "category": "Sports",
+   "text": "Name the #1 largest stadium in the world by seating capacity.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "Narendra Modi Stadium",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "Narendra Modi Stadium",
+      "Motera",
+      "Motera Stadium",
+      "Ahmedabad"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Rungrado 1st of May Stadium",
+      "May Day Stadium",
+      "Rungrado",
+      "Pyongyang"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "Michigan Stadium",
+      "The Big House",
+      "Big House"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Beaver Stadium",
+      "Penn State"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "Ohio Stadium",
+      "The Horseshoe",
+      "Ohio State"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Kyle Field",
+      "Texas A&M"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Tiger Stadium",
+      "LSU",
+      "Death Valley"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Neyland Stadium",
+      "Neyland",
+      "Tennessee"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Darrell K Royal–Texas Memorial Stadium",
+      "DKR",
+      "Texas Memorial Stadium",
+      "Darrell K Royal"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Bryant–Denny Stadium",
+      "Bryant-Denny",
+      "Bryant Denny",
+      "Alabama"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Melbourne Cricket Ground",
+      "MCG"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Camp Nou",
+    "Wembley",
+    "Indianapolis Motor Speedway",
+    "AT&T Stadium",
+    "Maracanã"
+   ],
+   "source": "List of stadiums by capacity: Narendra Modi Stadium 132,000, Rungrado May Day Stadium ~114,000, Michigan Stadium 107,601, Beaver Stadium 106,572…",
+   "sourceUrl": "https://en.wikipedia.org/wiki/List_of_stadiums_by_capacity"
+  },
+  {
+   "id": 614,
+   "kind": "guess",
+   "category": "Animals",
+   "text": "A koala sleeps about 20 hours a day. About what % of the day is that?",
+   "answer": 83,
+   "note": "Eucalyptus leaves give so little energy that koalas sleep to save it.",
+   "finale": false,
+   "source": "National Geographic, Koala: sleeps 18-22 hours a day",
+   "sourceUrl": "https://www.nationalgeographic.com/animals/mammals/facts/koala"
+  },
+  {
+   "id": 615,
+   "kind": "guess",
+   "category": "Space",
+   "text": "According to the Planck space mission, about what % of the universe is dark energy?",
+   "answer": 68,
+   "note": "Everything we can see — stars, planets, people — is only about 5%.",
+   "finale": false,
+   "source": "NASA/JPL, Planck results: 68.3% dark energy, 26.8% dark matter, 4.9% normal matter",
+   "sourceUrl": "https://www.jpl.nasa.gov/images/pia16878-refining-the-ingredients-of-our-universe/"
+  },
+  {
+   "id": 616,
+   "kind": "text",
+   "category": "Tech",
+   "text": "Name the #1 most-used language for website content.",
+   "answer": null,
+   "note": null,
+   "finale": false,
+   "top1": "English",
+   "textAnswers": [
+    {
+     "rank": 1,
+     "texts": [
+      "English"
+     ]
+    },
+    {
+     "rank": 2,
+     "texts": [
+      "Spanish",
+      "Español"
+     ]
+    },
+    {
+     "rank": 3,
+     "texts": [
+      "German",
+      "Deutsch"
+     ]
+    },
+    {
+     "rank": 4,
+     "texts": [
+      "Japanese"
+     ]
+    },
+    {
+     "rank": 5,
+     "texts": [
+      "French",
+      "Français"
+     ]
+    },
+    {
+     "rank": 6,
+     "texts": [
+      "Portuguese"
+     ]
+    },
+    {
+     "rank": 7,
+     "texts": [
+      "Russian"
+     ]
+    },
+    {
+     "rank": 8,
+     "texts": [
+      "Italian"
+     ]
+    },
+    {
+     "rank": 9,
+     "texts": [
+      "Dutch",
+      "Flemish"
+     ]
+    },
+    {
+     "rank": 10,
+     "texts": [
+      "Polish"
+     ]
+    },
+    {
+     "rank": 11,
+     "texts": [
+      "Turkish"
+     ]
+    },
+    {
+     "rank": 12,
+     "texts": [
+      "Indonesian",
+      "Bahasa Indonesia"
+     ]
+    },
+    {
+     "rank": 13,
+     "texts": [
+      "Chinese",
+      "Mandarin"
+     ]
+    },
+    {
+     "rank": 14,
+     "texts": [
+      "Persian",
+      "Farsi"
+     ]
+    }
+   ],
+   "unlisted": [
+    "Hindi",
+    "Arabic",
+    "Bengali",
+    "Korean",
+    "Vietnamese"
+   ],
+   "source": "W3Techs, content languages (Dec 2026): English 49.5%, Spanish 6.0%, German 6.0%, Japanese 4.9%, French 4.6%…",
+   "sourceUrl": "https://w3techs.com/technologies/overview/content_language"
+  },
+  {
+   "id": 617,
+   "kind": "guess",
+   "category": "Stocks · Finale",
+   "text": "Since 1928, in what % of years has the S&P 500 ended the year higher?",
+   "answer": 73,
+   "note": "72 of 98 years — but a truly \"average\" year is rare.",
+   "finale": true,
+   "source": "A Wealth of Common Sense: the S&P 500 was up in 72 of 98 years, 1928-2025",
+   "sourceUrl": "https://awealthofcommonsense.com/2026/07/the-ups-and-the-downs-of-the-stock-market/"
   }
  ]
 }

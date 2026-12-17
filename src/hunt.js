@@ -10,7 +10,7 @@ const GRACE_MS = 3000; // network slack after the clock runs out
 /** Validate the parsed hunts.json. Bad lists are skipped loudly. */
 export function prepareHunts(raw) {
   const lists = (raw?.lists || []).filter((l) => {
-    const ok = Number.isInteger(l.id) && l.prompt && Array.isArray(l.entries) && l.entries.length >= 5
+    const ok = Number.isInteger(l.id) && l.prompt && Array.isArray(l.entries) && l.entries.length >= 4
       && l.entries.every((e) => Array.isArray(e) && e.length && e.every((t) => typeof t === "string"));
     if (!ok) console.warn(`[hunt] skipping invalid list ${l?.id}`);
     return ok;

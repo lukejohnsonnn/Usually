@@ -153,17 +153,17 @@ test("matcher: forgiving about typing, conservative about meaning", () => {
 });
 
 test("bank meets the standard", () => {
-  assert.equal(bank.length, 359, "retired questions stay in the file");
+  assert.equal(bank.length, 457, "retired questions stay in the file");
   const active = bank.filter((q) => !q.retired);
-  assert.equal(active.length, 303);
+  assert.equal(active.length, 401);
   const count = (k) => active.filter((q) => G.poolOf(q) === k).length;
-  assert.equal(count("guess"), 199);
-  assert.equal(count("finale"), 38);
+  assert.equal(count("guess"), 255);
+  assert.equal(count("finale"), 52);
   const fresh = active.filter((q) => !q.exposed);
-  assert.equal(fresh.length, 168, "168 brand-new questions nobody has seen");
+  assert.equal(fresh.length, 266, "266 brand-new questions nobody has seen");
   for (const id of [190, 192, 203, 257, 299, 80, 255, 338, 370]) assert.equal(bank.find((q) => q.id === id).retired, true, `q${id} retired`);
   assert.ok(!bank.some((q) => q.kind === "split" || "leftLabel" in q || "rightLabel" in q), "no Split questions remain");
-  assert.equal(count("text"), 66);
+  assert.equal(count("text"), 94);
   for (const q of bank) {
     assert.ok(q.source && q.source.length > 10, `q${q.id} has a source`);
     assert.ok(!("votable" in q), `q${q.id} has no voting field`);
@@ -199,7 +199,7 @@ test("a sharp run reaches the ruby bee; a mediocre one does not", () => {
 test("bank: no self-assessment, belief-poll or duplicate prompts", () => {
   for (const q of bank) {
     assert.doesNotMatch(q.text, /think they could|believe|would give up|could do a random/i, `q${q.id} "${q.text}"`);
-    if (!q.retired) assert.doesNotMatch(q.text, /\b(black|white|hispanic|latino|asian|race|racial|ethnic|indian or alaska native)\b(?! death| sea| hole| friday)/i, `q${q.id} is a race-based question: "${q.text}"`);
+    if (!q.retired) assert.doesNotMatch(q.text, /\b(black|white|hispanic|latino|asian|race|racial|ethnic|indian or alaska native)\b(?! death| sea| hole| friday| keys)/i, `q${q.id} is a race-based question: "${q.text}"`);
   }
   const texts = bank.map((q) => q.text.toLowerCase());
   assert.equal(new Set(texts).size, texts.length, "no duplicate prompts");
@@ -231,11 +231,11 @@ test("a guess of 50 when the answer is 27 is Bland, not Bitter", () => {
 
 test("schedule: every scheduled day is brand-new questions, each used once, in Daily order", () => {
   const days = loadSchedule(path.join(root, "data", "schedule.json"), bank);
-  assert.equal(days.length, 21);
+  assert.equal(days.length, 35);
   assert.equal(days[0].date, "2026-11-20");
-  assert.equal(days.at(-1).date, "2026-12-10");
+  assert.equal(days.at(-1).date, "2026-12-30");
   const all = days.flatMap((d) => d.ids);
-  assert.equal(new Set(all).size, 147, "no question twice");
+  assert.equal(new Set(all).size, 245, "no question twice");
   for (const d of days) {
     assert.ok(G.isValidSet(d.ids, bank), `${d.date} is a valid Daily`);
     for (const id of d.ids) {
